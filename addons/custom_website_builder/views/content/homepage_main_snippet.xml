@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <template id="caren_full_homepage_snippet" name="Caren Homepage Main Block">
+        <section class="s_caren_full_homepage oe_structure" data-snippet="caren_full_homepage_snippet">
+
+            <div class="s_caren_hero_section bg-img-1 oe_img_bg">
+                <div class="bg_overlay">
+                    <div class="container">
+                         <div class="row">
+                            <div class="col-lg-7 col-md-10">
+                                <p class="tagline">ELECTRICAL SERVICES COMPANY</p>
+                                <h1 class="display-3 fw-bold my-3">Design that<br/>Delivers Results.</h1>
+                                <p class="lead">The environment is everything around us, including living and non-living things like land, water, and animals.</p>
+                                <div class="d-flex align-items-center gap-4 mt-4">
+                                    <a href="#" class="btn btn-primary rounded-pill px-4 py-2">View Project</a>
+                                    <div class="d-flex align-items-center">
+                                        <div class="user_avatars">
+                                            <img src="/web/image/res.users/1/image_128" class="user_avatar" alt="User 1"/>
+                                            <img src="/web/image/res.users/2/image_128" class="user_avatar" alt="User 2"/>
+                                            <img src="/web/image/res.partner/3/image_128" class="user_avatar" alt="User 3"/>
+                                        </div>
+                                        <div class="ms-2">
+                                            <div class="stars"><i class="fa fa-star"/> <i class="fa fa-star"/> <i class="fa fa-star"/> <i class="fa fa-star"/> <i class="fa fa-star"/></div>
+                                            <span class="rating_text">4.8 rating</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="s_caren_features">
+                <div class="s_caren_features_wrapper">
+                    <div class="container">
+                        <div class="row g-4 justify-content-center">
+                            <div class="col-lg-3 col-md-6"><img class="img-fluid h-100 w-100" style="object-fit: cover; border-radius: 20px;" src="/custom_website_builder/static/src/img/placeholder_tower.jpg" alt="Electrical Tower"/></div>
+                            <div class="col-lg-3 col-md-6"><div class="feature_card"><i class="fa fa-shield fa-2x mb-3"/><h4>Quality Guaranty</h4><p>All our electrical services are available in affordable prices never pay extra amount after any services.</p></div></div>
+                            <div class="col-lg-3 col-md-6"><div class="feature_card"><i class="fa fa-trophy fa-2x mb-3"/><h4>Award Winning</h4><p>With a team of highly trained and certified electricians, we are dedicated to delivering top notch electrical solutions.</p></div></div>
+                            <div class="col-lg-3 col-md-6"><div class="feature_card"><i class="fa fa-lightbulb-o fa-2x mb-3"/><h4>24/7 Availability</h4><p>Our team always available to provide a better and quick solution for your electrical service needs.</p></div></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="s_caren_about_us">
+                 <div class="s_caren_about_us_wrapper">
+                    <div class="container">
+                        <div class="row align-items-center">
+                            <div class="col-lg-6">
+                                <p class="tagline">HOW WE CAN HELP</p>
+                                <h2 class="fw-bold display-5">Experienced Electricians Providing Quality Electrical Services</h2>
+                                <p class="text-muted my-3">All of our services are backed by our 100% satisfaction guarantee. Our electricians can install anything from new security lighting for your outdoors to a whole home generator that will keep your appliances working during a power outage.</p>
+                                <div class="row"><div class="col-md-6"><ul class="list-unstyled"><li class="d-flex align-items-center my-2"><i class="fa fa-check-circle me-2"/>Energy-Efficient Lighting Solutions</li><li class="d-flex align-items-center my-2"><i class="fa fa-check-circle me-2"/>Home Automation Integration</li></ul></div><div class="col-md-6"><ul class="list-unstyled"><li class="d-flex align-items-center my-2"><i class="fa fa-check-circle me-2"/>Home Automation Integration</li><li class="d-flex align-items-center my-2"><i class="fa fa-check-circle me-2"/>Electrical Consultation and Design</li></ul></div></div>
+                                <a href="#" class="btn btn-dark rounded-pill mt-4 px-4 py-2">More About Us</a>
+                            </div>
+                            <div class="col-lg-6 mt-5 mt-lg-0">
+                                <div class="image_composition">
+                                    <img src="/custom_website_builder/static/src/img/placeholder_about1.jpg" class="img_1" alt="Electrician at work"/><img src="/custom_website_builder/static/src/img/placeholder_about2.jpg" class="img_2" alt="Wiring"/><div class="experience_badge"><span class="display-4 fw-bold">30</span><span>+Years<br/>Experience</span></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </template>
+
+    <template id="caren_full_homepage_snippet_add" inherit_id="website.snippets">
+        <xpath expr="//snippets[@id='snippet_content']" position="inside">
+            <t t-snippet="custom_website_builder.caren_full_homepage_snippet" t-thumbnail="/custom_website_builder/static/src/img/snippets_thumb/full_homepage.svg"/>
+        </xpath>
+    </template>
+</odoo>

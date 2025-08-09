@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <template id="about_us_banner_snippet" name="About Us Banner">
+        <section class="s_about_us_banner oe_img_bg oe_structure" data-snippet="about_us_banner_snippet">
+            <div class="container text-center">
+                <h1 class="display-2 fw-bold">About us</h1>
+                <p class="breadcrumb_text">HOME - ABOUT US</p>
+            </div>
+        </section>
+    </template>
+
+    <template id="about_us_banner_snippet_add" inherit_id="website.snippets">
+        <xpath expr="//snippets[@id='snippet_content']" position="inside">
+            <t t-snippet="custom_website_builder.about_us_banner_snippet" t-thumbnail="/custom_website_builder/static/src/img/snippets_thumb/about_banner.svg"/>
+        </xpath>
+    </template>
+</odoo>

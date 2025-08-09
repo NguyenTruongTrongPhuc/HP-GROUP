@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+
+        <!-- Thêm snippet vào danh sách snippets -->
+        <template id="snippet_column" inherit_id="website.snippets" priority="8">
+            <xpath expr="//snippets[@id='snippet_content']" position="inside">
+                <t t-snippet="custom_website_builder.leandix_column_snippet" t-thumbnail="/custom_website_builder/static/src/img/snippets_options/carousel.png" />
+            </xpath>
+        </template>
+        <template id="snippet_carousel" inherit_id="website.snippets" priority="9">
+            <xpath expr="//snippets[@id='snippet_content']" position="inside">
+                <t t-snippet="custom_website_builder.leandix_carousel_snippet" t-thumbnail="/custom_website_builder/static/src/img/snippets_options/carousel.png" />
+            </xpath>
+        </template>
+        <template id="snippet_block" inherit_id="website.snippets" priority="10">
+        <xpath expr="//snippets[@id='snippet_content']" position="inside">
+            <t t-snippet="custom_website_builder.leandix_block_snippet"
+            t-thumbnail="/custom_website_builder/static/src/img/snippets_options/carousel.png" />
+        </xpath>
+        </template>
+
+    </data>
+</odoo>

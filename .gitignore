@@ -1,0 +1,21 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Odoo server files
+*.log
+*.pid
+*.egg
+sessions/
+filestore/
+
+# Docker files
+odoo_data/
+db_data/
+.env
+
+# IDE files
+.vscode/
+.idea/
+*.swp

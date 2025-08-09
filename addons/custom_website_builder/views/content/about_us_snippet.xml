@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <template id="caren_about_us_snippet" name="Caren About Us Section">
+        <section class="s_caren_about_us oe_structure" data-snippet="caren_about_us_snippet">
+            <div class="s_caren_about_us_wrapper">
+                <div class="container">
+                    <div class="row align-items-center">
+                        <div class="col-lg-6">
+                            <p class="tagline">HOW WE CAN HELP</p>
+                            <h2 class="fw-bold display-5">Experienced Electricians Providing Quality Electrical Services</h2>
+                            <p class="text-muted my-3">All of our services are backed by our 100% satisfaction guarantee. Our electricians can install anything from new security lighting for your outdoors to a whole home generator that will keep your appliances working during a power outage.</p>
+                            <div class="row">
+                                <div class="col-md-6">
+                                    <ul class="list-unstyled">
+                                        <li class="d-flex align-items-center my-2"><i class="fa fa-check-circle me-2"/>Energy-Efficient Lighting Solutions</li>
+                                        <li class="d-flex align-items-center my-2"><i class="fa fa-check-circle me-2"/>Home Automation Integration</li>
+                                    </ul>
+                                </div>
+                                <div class="col-md-6">
+                                    <ul class="list-unstyled">
+                                        <li class="d-flex align-items-center my-2"><i class="fa fa-check-circle me-2"/>Home Automation Integration</li>
+                                        <li class="d-flex align-items-center my-2"><i class="fa fa-check-circle me-2"/>Electrical Consultation and Design</li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <a href="#" class="btn btn-dark rounded-pill mt-4 px-4 py-2">More About Us</a>
+                        </div>
+                        <div class="col-lg-6 mt-5 mt-lg-0">
+                            <div class="image_composition">
+                                <img src="/custom_website_builder/static/src/img/placeholder_about1.jpg" class="img_1" alt="Electrician at work"/>
+                                <img src="/custom_website_builder/static/src/img/placeholder_about2.jpg" class="img_2" alt="Wiring"/>
+                                <div class="experience_badge">
+                                    <span class="display-4 fw-bold">30</span>
+                                    <span>+Years<br/>Experience</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </template>
+
+    <template id="caren_about_us_snippet_add" inherit_id="website.snippets">
+        <xpath expr="//snippets[@id='snippet_content']" position="inside">
+            <t t-snippet="custom_website_builder.caren_about_us_snippet" t-thumbnail="/custom_website_builder/static/src/img/snippets_thumb/about_us.svg"/>
+        </xpath>
+    </template>
+</odoo>

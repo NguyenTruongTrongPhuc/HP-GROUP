@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <template id="parallax_stats_snippet" name="Parallax Stats">
+        <section class="s_parallax_stats oe_img_bg oe_structure s_parallax" data-snippet="parallax_stats_snippet"
+                 data-scroll-background-ratio="0">
+            <div class="bg_overlay">
+                <div class="container">
+                    <div class="row align-items-center">
+                        <div class="col-lg-6">
+                            <p class="tagline">EXPERIENCED RESULTS</p>
+                            <h2 class="display-4 fw-bold my-3">Where Quality Meets<br/>Excellence In <span class="highlight">Electrical Solutions</span></h2>
+                            <p class="lead">Don't hesitate to reach out to us today for a consultation or to schedule an appointment. Let us brighten your life with safety, efficiency, and expert craftsmanship.</p>
+                            <a href="#" class="btn btn-primary rounded-pill px-4 py-2 mt-3">
+                                Get Started <i class="fa fa-arrow-right ms-2"/>
+                            </a>
+                        </div>
+                        <div class="col-lg-5 offset-lg-1 mt-5 mt-lg-0">
+                            <div class="stats_card mb-4">
+                                <p>Happy Clients</p>
+                                <span class="display-4 fw-bold">56k</span>
+                                <p class="text-muted">Technology a stylistic formula</p>
+                            </div>
+                            <div class="row">
+                                <div class="col-md-6">
+                                    <div class="stats_card">
+                                        <p>Complete projects</p>
+                                        <span class="display-5 fw-bold">130+</span>
+                                        <p class="text-muted">Nationwide Projects Completed</p>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="stats_card">
+                                        <p>Happy Customer</p>
+                                        <span class="display-5 fw-bold">600+</span>
+                                        <p class="text-muted">Work is From Repeat Business</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </template>
+
+    <template id="parallax_stats_snippet_add" inherit_id="website.snippets">
+        <xpath expr="//snippets[@id='snippet_content']" position="inside">
+            <t t-snippet="custom_website_builder.parallax_stats_snippet" t-thumbnail="/custom_website_builder/static/src/img/snippets_thumb/parallax_stats.svg"/>
+        </xpath>
+    </template>
+</odoo>

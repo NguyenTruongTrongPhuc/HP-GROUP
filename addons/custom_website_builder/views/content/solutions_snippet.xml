@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <template id="solutions_snippet" name="Solutions Tailored">
+        <section class="s_solutions oe_structure" data-snippet="solutions_snippet">
+            <div class="container">
+                <div class="row text-center mb-5">
+                    <div class="col-12">
+                        <p class="tagline">WHAT WE OFFER</p>
+                        <h2 class="display-5 fw-bold">Solutions Tailored To<br/>Your Needs</h2>
+                    </div>
+                </div>
+                <div class="solutions_grid">
+                    <div class="solution_item o_anim_fade_in_up" style="--d: 1;">
+                        <img src="/custom_website_builder/static/src/img/placeholder_icon1.jpg" alt="Electrical Repairs"/>
+                        <span>Electrical Repairs</span>
+                    </div>
+                    <div class="solution_item o_anim_fade_in_up" style="--d: 2;">
+                        <img src="/custom_website_builder/static/src/img/placeholder_icon2.jpg" alt="Lighting Solutions"/>
+                        <span>Lighting Solutions</span>
+                    </div>
+                    <div class="solution_item o_anim_fade_in_up" style="--d: 3;">
+                        <img src="/custom_website_builder/static/src/img/placeholder_icon3.jpg" alt="Wiring and Rewiring"/>
+                        <span>Wiring And Rewiring</span>
+                    </div>
+                    <div class="solution_item o_anim_fade_in_up" style="--d: 4;">
+                        <img src="/custom_website_builder/static/src/img/placeholder_icon4.jpg" alt="Panel Upgrades"/>
+                        <span>Panel Upgrades</span>
+                    </div>
+                    <div class="solution_item o_anim_fade_in_up" style="--d: 5;">
+                        <img src="/custom_website_builder/static/src/img/placeholder_icon5.jpg" alt="Emergency"/>
+                        <span>Emergency</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </template>
+
+    <template id="solutions_snippet_add" inherit_id="website.snippets">
+        <xpath expr="//snippets[@id='snippet_content']" position="inside">
+            <t t-snippet="custom_website_builder.solutions_snippet" t-thumbnail="/custom_website_builder/static/src/img/snippets_thumb/solutions.svg"/>
+        </xpath>
+    </template>
+</odoo>

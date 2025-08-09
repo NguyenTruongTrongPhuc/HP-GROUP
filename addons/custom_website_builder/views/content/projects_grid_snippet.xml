@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <template id="projects_grid_snippet" name="Projects Grid">
+        <section class="s_zigzag_projects oe_structure" data-snippet="projects_grid_snippet">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-6">
+                        <div class="project_item mb-4">
+                            <div class="image_wrapper">
+                                <img src="/custom_website_builder/static/src/img/placeholder_project1.jpg" class="img-fluid" alt="House Wiring Repair"/>
+                                <div class="project_caption">
+                                    <span class="location"><i class="fa fa-map-marker me-2"/>Wembley, London</span>
+                                    <h3>House Wiring Repair</h3>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project_item mb-4">
+                            <div class="image_wrapper">
+                                <img src="/custom_website_builder/static/src/img/placeholder_project3.jpg" class="img-fluid" alt="Commercial Lighting"/>
+                                <div class="project_caption">
+                                    <span class="location"><i class="fa fa-map-marker me-2"/>Wembley, London</span>
+                                    <h3>Commercial Lighting Installation</h3>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="intro_text_block mt-4">
+                            <p class="text-muted">See the expertise and precision we bring to every electrical challenge, from residential fixes to large-scale industrial installations.</p>
+                            <a href="#" class="btn btn-dark rounded-pill px-4 py-2 mt-3">
+                                Get Started <i class="fa fa-arrow-right ms-2"/>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-6">
+                        <div class="title_block mb-4">
+                            <p class="tagline">OUR PROJECTS</p>
+                            <h2 class="display-5 fw-bold">High Quality Projects Crafted By Expert Designers</h2>
+                        </div>
+                        <div class="project_item mb-4">
+                            <div class="image_wrapper">
+                                <img src="/custom_website_builder/static/src/img/placeholder_project2.jpg" class="img-fluid" alt="Emergency Electrical"/>
+                                <div class="project_caption">
+                                    <span class="location"><i class="fa fa-map-marker me-2"/>Wembley, London</span>
+                                    <h3>Emergency Electrical Services</h3>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project_item mb-4">
+                            <div class="image_wrapper">
+                                <img src="/custom_website_builder/static/src/img/placeholder_project4.jpg" class="img-fluid" alt="Smart Home Power"/>
+                                <div class="project_caption">
+                                    <span class="location"><i class="fa fa-map-marker me-2"/>Wembley, London</span>
+                                    <h3>Smart Home Power Setup</h3>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </template>
+
+    <template id="projects_grid_snippet_add" inherit_id="website.snippets">
+        <xpath expr="//snippets[@id='snippet_content']" position="inside">
+            <t t-snippet="custom_website_builder.projects_grid_snippet" t-thumbnail="/custom_website_builder/static/src/img/snippets_thumb/projects_grid.svg"/>
+        </xpath>
+    </template>
+</odoo>

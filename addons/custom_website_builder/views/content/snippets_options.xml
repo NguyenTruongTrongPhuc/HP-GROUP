@@ -1,0 +1,184 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+  <data>
+    <template id="leandix_block_options" inherit_id="website.snippet_options" priority="120">
+      <xpath expr="." position="inside">
+        <div data-selector="[data-snippet='leandix_block_snippet']" data-js="LinkSetter">
+        <!-- Link setting -->
+        <we-row string="Link URL">
+          <we-input
+            data-set-url="true"
+            data-name="custom_link"
+            placeholder="https://example.com"
+          />
+        </we-row>
+
+        <!-- Over Flow -->
+        <we-select string="Overflow" name="overflow">
+          <we-button string="Visible" data-select-class="overflow_visible;"/>
+          <we-button string="Hidden" data-select-class="overflow_hidden;"/>
+          <we-button string="Scroll" data-select-class="overflow_scroll;"/>
+          <we-button string="Auto" data-select-class="overflow_auto;"/>
+        </we-select>
+
+          <!-- Display option -->
+          <we-select string="Display" name="display">
+            <we-button string="Block" data-select-class="block_display_display"/>
+            <we-button string="Flex" data-select-class="block_display_flex"/>
+            <we-button string="Inline Block" data-select-class="block_display_inline"/>
+          </we-select>
+          <we-select string="Flex Direction" name="display">
+            <we-button string="Row" data-select-class="flex-row"/>
+            <we-button string="Column" data-select-class="flex-column"/>
+          </we-select>
+
+
+          <we-select string="Align Items (Flex)" name="align_items">
+            <we-button string="Start" data-select-class="align-items-start"/>
+            <we-button string="Center" data-select-class="align-items-center"/>
+            <we-button string="End" data-select-class="align-items-end"/>
+          </we-select>
+          <we-select string="Justify Content (Flex)" name="justify_content">
+            <we-button string="Start" data-select-class="justify-content-start"/>
+            <we-button string="Center" data-select-class="justify-content-center"/>
+            <we-button string="End" data-select-class="justify-content-end"/>
+            <we-button string="Between" data-select-class="justify-content-between"/>
+            <we-button string="Around" data-select-class="justify-content-around"/>
+            <we-button string="Evenly" data-select-class="justify-content-evenly"/>
+          </we-select>
+
+
+          <!-- Padding -->
+          <we-row string="Padding">
+            <we-input data-css-property="padding" data-unit="px" data-select-style="0"/>
+          </we-row>
+          <!-- Border Radius -->
+          <we-row string="Border Radius">
+            <we-input 
+              data-css-property="border-radius" 
+              data-unit="px" 
+              data-select-style="0"/>
+          </we-row>
+          <!-- Border style -->
+          <we-select string="Border Style" name="border_style">
+            <we-button string="No Border" data-select-class="border-0"/>
+            <we-button string="Thin Black" data-select-class="border border-dark border-1"/>
+            <we-button string="Thick Black Rounded" data-select-class="border border-dark border-4 rounded"/>
+            <we-button string="Top Only Black" data-select-class="border-0 border-top border-dark border-2"/>
+          </we-select>
+
+
+          <!-- Border Width-->
+          <we-row string="Border Width">
+            <we-input data-css-property="border-width" data-unit="px" data-select-style="1px"/>
+          </we-row>
+          <!-- Border Color -->
+          <we-row string="Border Color">
+            <we-colorpicker 
+              data-css-property="border-color" 
+              data-select-style="true"/>
+          </we-row>
+
+        </div>
+      </xpath>
+    </template>
+
+
+  
+    <template id="leandix_carousel_options" inherit_id="website.snippet_options" priority="119">
+      <xpath expr="." position="inside">
+        <div data-selector="[data-snippet='carousel']" data-js="AdvanceCarousel">
+          <!-- This is dummy for calling Odoo carousel js function-->
+        </div>
+      </xpath>
+    </template>
+
+    <template id="custom_column_option" inherit_id="website.snippet_options" name="Content Structure">
+      <xpath expr="." position="inside">
+        <div data-selector="#column_snippet_selector" data-js="ColumnSnippet">
+          <we-row string="Item">
+            <we-button data-add-item="true" data-no-preview="true" class="o_we_bg_brand_primary">Add Item</we-button>
+          </we-row>
+        </div>
+      </xpath>
+    </template>
+
+
+    <template id="leandix_advance_config" inherit_id="website.snippet_options" priority="121">
+      <xpath expr="." position="inside">
+        <div data-selector="[data-snippet='carousel'],#column_snippet_selector,[data-snippet='leandix_block_snippet']" data-js="AdvanceConfig">
+          <we-row string="Width">
+            <we-input data-name="customWidth" placeholder="e.g. 100%, 300px" />
+            <we-button data-apply-width="true" string="Apply Width" data-no-preview="true" class="o_we_bg_brand_primary" />
+          </we-row>
+          <we-row string="height">
+            <we-input data-name="customHeight" placeholder="e.g. 100%, 300px" />
+            <we-button data-apply-height="true" string="Apply height" data-no-preview="true" class="o_we_bg_brand_primary" />
+          </we-row>
+          <we-row string="padding">
+            <we-input data-name="customPadding" placeholder="e.g. 100%, 300px" />
+            <we-button data-apply-padding="true" string="Apply Padding" data-no-preview="true" class="o_we_bg_brand_primary" />
+          </we-row>
+          <we-row string="margin">
+            <we-input data-name="customMargin" placeholder="e.g. 100%, 300px" />
+            <we-button data-apply-margin="true" string="Apply Margin" data-no-preview="true" class="o_we_bg_brand_primary" />
+          </we-row>
+          <!-- Full Width toggle -->
+          <we-row string="Break Width Limits">
+            <we-checkbox data-apply-full-width="" data-select-class="leandix_full_width" data-name="fullWidth" data-no-preview="true"/>
+          </we-row>
+        </div>
+      </xpath>
+    </template>
+
+
+    <template id="leandix_advance_img_config" inherit_id="website.snippet_options" priority="122">
+      <xpath expr="." position="inside">
+        <div data-selector="img" data-js="AdvanceConfig">
+
+          <!-- Width & Height -->
+          <we-row string="Width">
+            <we-input data-name="customWidth" placeholder="e.g. 100%, 300px" />
+            <we-button data-apply-width="true" string="Apply" data-no-preview="true" class="o_we_bg_brand_primary" />
+          </we-row>
+          <we-row string="Height">
+            <we-input data-name="customHeight" placeholder="e.g. 100%, 300px" />
+            <we-button data-apply-height="true" string="Apply" data-no-preview="true" class="o_we_bg_brand_primary" />
+          </we-row>
+          <we-row string="Overlay">
+            <we-input data-name="customOverlay" placeholder="0.1 - 1" />
+            <we-button data-apply-overlay="true" string="Apply" data-no-preview="true" class="o_we_bg_brand_primary" />
+          </we-row>
+
+      <!-- Image Fit -->
+      <we-row string="Image Fit">
+        <we-select class="o_we_user_value_widget">
+            <we-button class="o_we_user_value_widget" data-select-class="Object_fit_contain"><div>Fit Inside</div></we-button>
+            <we-button class="o_we_user_value_widget" data-select-class="Object_fit_cover"><div>Fill and Crop</div></we-button>
+            <we-button class="o_we_user_value_widget" data-select-class="Object_fit_fill"><div>Stretch</div></we-button>
+            <we-button class="o_we_user_value_widget" data-select-class="Object_fit_none"><div>No Fit</div></we-button>
+            <we-button class="o_we_user_value_widget" data-select-class="Object_fit_scale-down"><div>Scale Down</div></we-button>
+        </we-select>
+      </we-row>
+
+      <!-- Image Position -->
+      <we-row string="Image Position">
+        <we-select class="o_we_user_value_widget">
+          <we-title>Image Position</we-title>
+            <we-button class="o_we_user_value_widget" data-select-class="Object_position_center"><div>Center</div></we-button>
+            <we-button class="o_we_user_value_widget" data-select-class="Object_position_top"><div>Top</div></we-button>
+            <we-button class="o_we_user_value_widget" data-select-class="Object_position_bottom"><div>Bottom</div></we-button>
+            <we-button class="o_we_user_value_widget" data-select-class="Object_position_left"><div>Left</div></we-button>
+            <we-button class="o_we_user_value_widget" data-select-class="Object_position_right"><div>Right</div></we-button>
+        </we-select>
+      </we-row>
+
+
+        </div>
+      </xpath>
+    </template>
+
+
+
+  </data>
+</odoo>

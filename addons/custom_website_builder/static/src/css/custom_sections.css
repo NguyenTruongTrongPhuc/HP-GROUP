@@ -1,0 +1,113 @@
+/* =================================== */
+/* ==   CUSTOM WEBSITE SECTIONS     == */
+/* =================================== */
+
+/* === Hero Section (Banner) === */
+.s_caren_hero_section {
+    background-position: center;
+    background-size: cover;
+    color: #fff;
+}
+.s_caren_hero_section .bg_overlay {
+    background-color: rgba(13, 29, 46, 0.85);
+    padding: 120px 0;
+}
+.s_caren_hero_section .tagline {
+    color: #f8ae25;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+.s_caren_hero_section .btn-primary {
+    background-color: #f8ae25;
+    border-color: #f8ae25;
+    font-weight: bold;
+}
+.s_caren_hero_section .user_avatars { display: inline-flex; }
+.s_caren_hero_section .user_avatar {
+    height: 40px;
+    width: 40px;
+    border-radius: 50%;
+    border: 2px solid #fff;
+    margin-left: -15px;
+    object-fit: cover;
+}
+.s_caren_hero_section .user_avatar:first-child { margin-left: 0; }
+.s_caren_hero_section .stars { color: #f8ae25; }
+.s_caren_hero_section .rating_text { font-size: 0.9em; }
+
+/* === Features Section === */
+.s_caren_features_wrapper {
+    padding: 100px 0;
+    background-color: #ffffff;
+}
+.s_caren_features .feature_card {
+    background-color: #f8f9fa;
+    padding: 40px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    color: #0d1d2e;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    height: 100%;
+    border-radius: 20px;
+}
+.s_caren_features .feature_card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+}
+.s_caren_features .feature_card i { color: #f8ae25; }
+
+/* === About Us Section === */
+.s_caren_about_us_wrapper {
+    padding: 100px 0;
+    background-color: #ffffff;
+    color: #0d1d2e; /* Chữ màu xanh đậm mặc định */
+}
+.s_caren_about_us .tagline {
+    color: #f8ae25;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+.s_caren_about_us .fa-check-circle { color: #f8ae25; }
+.s_caren_about_us .text-muted {
+    color: #6c757d !important; /* Màu chữ phụ mặc định của bootstrap */
+}
+.s_caren_about_us .image_composition {
+    position: relative;
+    min-height: 500px;
+}
+.s_caren_about_us .img_1 {
+    position: relative;
+    width: 100%;
+    border-radius: 20px;
+    z-index: 2;
+}
+.s_caren_about_us .img_2 {
+    position: absolute;
+    bottom: -50px;
+    left: -40px;
+    width: 60%;
+    border-radius: 20px;
+    border: 10px solid white;
+    z-index: 3;
+}
+.s_caren_about_us .experience_badge {
+    position: absolute;
+    top: 40px;
+    left: -40px;
+    background-color: #f8ae25;
+    color: #ffffff;
+    padding: 25px;
+    border-radius: 20px 20px 0 20px;
+    text-align: center;
+    line-height: 1.1;
+    width: 170px;
+    z-index: 4;
+}
+.s_caren_about_us .experience_badge span {
+    display: block;
+    font-weight: 500;
+}
+.s_caren_about_us .experience_badge .display-4 {
+    color: white;
+}

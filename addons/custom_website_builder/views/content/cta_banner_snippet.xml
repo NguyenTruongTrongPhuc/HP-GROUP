@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <template id="cta_banner_snippet" name="CTA Banner">
+        <section class="s_cta_banner oe_structure" data-snippet="cta_banner_snippet">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-7 text-content"> <p class="tagline">NEED HELP?</p>
+                        <h2 class="display-4 fw-bold my-3">Need Help With<br/>The Best Electrical<br/>Services?</h2>
+                        <p class="lead">
+                            Our team of skilled electricians delivers top-quality services tailored to your needs. From ensuring electrical safety to enhancing energy efficiency, we're here to handle everything with precision and care.
+                        </p>
+                        <div class="d-flex align-items-center flex-wrap gap-4 mt-4">
+                            <a href="#" class="btn btn-primary rounded-pill px-4 py-3">
+                                Give us a Call <i class="fa fa-arrow-right ms-2"/>
+                            </a>
+                            <div class="contact-info d-flex align-items-center">
+                                <div class="icon-stack">
+                                    <span class="icon-phone-wrapper"><i class="fa fa-phone"/></span>
+                                    <img src="/web/image/res.users/1/image_128" class="support-avatar" alt="Support"/>
+                                </div>
+                                <div class="ms-3">
+                                    <span class="d-block">Need Help?</span>
+                                    <strong class="d-block">(+480) 123 878 900</strong>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    </div>
+            </div>
+            <div class="electrician-image-container">
+                <img src="/custom_website_builder/static/src/img/about-banner-6.png" class="electrician_img" alt="Electrician"/>
+            </div>
+        </section>
+    </template>
+
+    <template id="cta_banner_snippet_add" inherit_id="website.snippets">
+        <xpath expr="//snippets[@id='snippet_content']" position="inside">
+            <t t-snippet="custom_website_builder.cta_banner_snippet" t-thumbnail="/custom_website_builder/static/src/img/snippets_thumb/cta_banner.svg"/>
+        </xpath>
+    </template>
+</odoo>

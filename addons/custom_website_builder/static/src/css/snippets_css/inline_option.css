@@ -1,0 +1,33 @@
+.font-arial {
+  font-family: Arial, sans-serif !important;
+}
+.font-helvetica {
+  font-family: Helvetica, sans-serif !important;
+}
+.font-times {
+  font-family: 'Times New Roman', serif !important;
+}
+.font-georgia {
+  font-family: Georgia, serif !important;
+}
+.font-courier {
+  font-family: 'Courier New', monospace !important;
+}
+.font-verdana {
+  font-family: Verdana, sans-serif !important;
+}
+.font-roboto {
+  font-family: Roboto, sans-serif !important;
+}
+.font-alata{
+    font-family: "Times New Roman";
+}
+.font-pt-serif{
+    font-family: 'Alata', sans-serif;
+}
+.hover-underline:hover {
+  text-decoration: underline !important;
+}
+.hover-none:hover {
+  text-decoration: none !important;
+}

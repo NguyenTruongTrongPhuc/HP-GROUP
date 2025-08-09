@@ -1,0 +1,13 @@
+<odoo>
+    <template id="custom_navbar_option" inherit_id="website.snippet_options" name="Custom Navbar Option">
+        <xpath expr="//div[@data-js='WebsiteLevelColor']/we-select" position="inside">
+            <we-button title="My Custom Navbar"
+                       data-name="header_custom_navbar_opt"
+                       data-trigger="regular_header_visibility_opt"
+                       data-customize-website-views="custom_website_builder.template_header_custom_navbar"
+                       data-customize-website-variable="'custom_navbar'"
+                       data-img="/custom_website_builder/static/src/img/snippets_options/header_template_custom.svg"
+                       id="custom_navbar_option_img"/>
+        </xpath>
+    </template>
+</odoo>

@@ -1,0 +1,163 @@
+/* ---- General Snippet Style ---- */
+.s_leandix_navigation {
+    position: relative; /* Quan trọng để overlay hoạt động đúng */
+    z-index: 1000;
+}
+
+/* ---- Sidebar Style ---- */
+.leandix_sidebar {
+    height: 100%;
+    width: 0; /* Ẩn mặc định */
+    position: fixed;
+    z-index: 1050;
+    top: 0;
+    left: 0;
+    background-color: #222;
+    overflow-x: hidden;
+    transition: 0.3s;
+    padding-top: 60px;
+}
+
+.leandix_sidebar.open {
+    width: 250px; /* Hiện ra khi có class 'open' */
+}
+
+.leandix_sidebar a {
+    padding: 8px 8px 8px 32px;
+    text-decoration: none;
+    font-size: 20px;
+    color: #818181;
+    display: block;
+    transition: 0.3s;
+    white-space: nowrap;
+}
+
+.leandix_sidebar a:hover {
+    color: #f1f1f1;
+}
+
+.leandix_sidebar .sidebar-close-btn {
+    position: absolute;
+    top: 0;
+    right: 15px;
+    font-size: 36px;
+}
+
+/* ---- Overlay Style ---- */
+.leandix_sidebar_overlay {
+    position: fixed;
+    display: none; /* Ẩn mặc định */
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    background-color: rgba(0, 0, 0, 0.5);
+    z-index: 1040;
+}
+
+.leandix_sidebar_overlay.active {
+    display: block; /* Hiện ra khi có class 'active' */
+}
+
+/* =================================== */
+/* ==   STYLES FOR CAREN NAVBAR       == */
+/* =================================== */
+
+.s_caren_style {
+    background-color: #0d1d2e; /* Dark Blue Background */
+    padding: 0.5rem 0;
+    font-family: sans-serif;
+}
+
+/* Ẩn nút toggler cũ nếu còn */
+.s_caren_style .navbar-toggler {
+    display: none;
+}
+
+.s_caren_style .navbar-nav .nav-link {
+    color: #ffffff;
+    font-weight: 500;
+    padding: 0.5rem 1rem;
+    transition: color 0.3s ease;
+}
+
+.s_caren_style .navbar-nav .nav-link:hover,
+.s_caren_style .navbar-nav .nav-link.active {
+    color: #f8ae25; /* Orange color for active/hover */
+}
+
+.s_caren_style .btn_get_quote {
+    background-color: #f8ae25; /* Orange Button */
+    padding: 12px 30px;
+    border: none;
+    transition: background-color 0.3s ease;
+}
+
+.s_caren_style .btn_get_quote:hover {
+    background-color: #e09b1c;
+    color: white;
+}
+
+.s_caren_style .contact-info small {
+    color: #a0a8b1;
+}
+
+/* Nút 3 chấm mở sidebar */
+.s_caren_style .sidebar-toggler-btn {
+    text-decoration: none;
+}
+
+/* Dropdown Menu Style */
+.s_caren_style .dropdown-menu {
+    background-color: #0d1d2e;
+    border: 1px solid #2a3c4d;
+    margin-top: 10px;
+}
+
+.s_caren_style .dropdown-item {
+    color: #ffffff;
+}
+
+.s_caren_style .dropdown-item:hover {
+    color: #f8ae25;
+    background-color: transparent;
+}
+
+/* =================================== */
+/* ==   GHI ĐÈ STYLE CHO MENU ĐỘNG  == */
+/* =================================== */
+
+/* Style chung cho các mục menu */
+header.s_caren_style #top_menu .nav-link {
+    color: #ffffff !important; /* Dùng !important để đảm bảo ghi đè */
+    font-weight: 500;
+    padding-left: 1rem;
+    padding-right: 1rem;
+    transition: color 0.3s ease;
+}
+
+/* Style cho mục menu đang được chọn (active) */
+header.s_caren_style #top_menu li.active > .nav-link {
+    color: #f8ae25 !important;
+}
+
+/* Style khi di chuột vào */
+header.s_caren_style #top_menu .nav-link:hover {
+    color: #f8ae25 !important;
+}
+
+/* Style cho menu con (dropdown) */
+header.s_caren_style #top_menu .dropdown-menu {
+    background-color: #0d1d2e;
+    border: 1px solid #2a3c4d;
+    margin-top: 10px;
+}
+
+header.s_caren_style #top_menu .dropdown-item {
+    color: #ffffff;
+}
+
+header.s_caren_style #top_menu .dropdown-item:hover {
+    color: #f8ae25;
+    background-color: transparent;
+}

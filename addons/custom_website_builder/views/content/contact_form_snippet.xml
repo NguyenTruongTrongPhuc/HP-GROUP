@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <template id="contact_form_snippet" name="Contact Form with Image">
+        <section class="s_contact_form_image oe_structure" data-snippet="contact_form_snippet">
+            <div class="contact_form_wrapper">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-lg-6 pe-lg-5">
+                            <p class="tagline">REQUEST A QUOTE</p>
+                            <h2 class="display-5 fw-bold my-3">Don't Hesitate To Reach Out To Us Today!</h2>
+                        </div>
+                        <div class="col-lg-6">
+                            <p class="text-muted">We'd Love To Share More With You. Please Complete This Form And Our Dedicated Team Will Get Back To You Shortly.</p>
+                            <form action="/website/form/" method="post" class="s_website_form mt-4" data-model_name="crm.lead" data-success_page="/contactus-thank-you">
+                                <div class="row g-3">
+                                    <div class="col-lg-6">
+                                        <input type="text" class="form-control" name="contact_name" placeholder="Your Name *" required="1"/>
+                                    </div>
+                                    <div class="col-lg-6">
+                                        <input type="email" class="form-control" name="email_from" placeholder="Email Address *" required="1"/>
+                                    </div>
+                                    <div class="col-lg-6">
+                                        <select class="form-select" name="service">
+                                            <option selected="">Select Service</option>
+                                            <option value="Electrical Repairs">Electrical Repairs</option>
+                                            <option value="Lighting Solutions">Lighting Solutions</option>
+                                            <option value="Panel Upgrades">Panel Upgrades</option>
+                                        </select>
+                                    </div>
+                                    <div class="col-lg-6">
+                                        <button type="submit" class="btn btn-primary w-100 h-100">Get Service</button>
+                                    </div>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="container">
+                <div class="bottom_image_wrapper">
+                    <img src="/custom_website_builder/static/src/img/placeholder_contact.jpg" class="img-fluid" alt="Technician with tablet"/>
+                </div>
+            </div>
+        </section>
+    </template>
+
+    <template id="contact_form_snippet_add" inherit_id="website.snippets">
+        <xpath expr="//snippets[@id='snippet_content']" position="inside">
+            <t t-snippet="custom_website_builder.contact_form_snippet" t-thumbnail="/custom_website_builder/static/src/img/snippets_thumb/contact_form.svg"/>
+        </xpath>
+    </template>
+</odoo>

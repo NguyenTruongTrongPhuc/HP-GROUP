@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <template id="caren_features_snippet" name="Caren Features Section">
+        <section class="s_caren_features oe_structure" data-snippet="caren_features_snippet">
+            <div class="s_caren_features_wrapper">
+                <div class="container">
+                    <div class="row g-4 justify-content-center">
+                        <div class="col-lg-3 col-md-6">
+                            <img class="img-fluid h-100 w-100" style="object-fit: cover; border-radius: 20px;" src="/custom_website_builder/static/src/img/placeholder_tower.jpg" alt="Electrical Tower"/>
+                        </div>
+                        <div class="col-lg-3 col-md-6">
+                            <div class="feature_card">
+                                <i class="fa fa-shield fa-2x mb-3"/>
+                                <h4>Quality Guaranty</h4>
+                                <p>All our electrical services are available in affordable prices never pay extra amount after any services.</p>
+                            </div>
+                        </div>
+                        <div class="col-lg-3 col-md-6">
+                            <div class="feature_card">
+                                <i class="fa fa-trophy fa-2x mb-3"/>
+                                <h4>Award Winning</h4>
+                                <p>With a team of highly trained and certified electricians, we are dedicated to delivering top notch electrical solutions.</p>
+                            </div>
+                        </div>
+                        <div class="col-lg-3 col-md-6">
+                            <div class="feature_card">
+                                <i class="fa fa-lightbulb-o fa-2x mb-3"/>
+                                <h4>24/7 Availability</h4>
+                                <p>Our team always available to provide a better and quick solution for your electrical service needs.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </template>
+
+    <template id="caren_features_snippet_add" inherit_id="website.snippets">
+        <xpath expr="//snippets[@id='snippet_content']" position="inside">
+            <t t-snippet="custom_website_builder.caren_features_snippet" t-thumbnail="/custom_website_builder/static/src/img/snippets_thumb/features.svg"/>
+        </xpath>
+    </template>
+</odoo>

@@ -1,0 +1,127 @@
+a{
+  text-decoration: none !important;
+}
+p,h1,h2,h3,h4,h5,h6{
+  margin: 0;
+}
+.column-options {
+width: 100%;
+display: flex;
+margin-top: 10px;
+}
+.column-label {
+  width: 50%;
+  display: flex;
+  align-items: center;
+}
+.column-button {
+  width: 50%;
+}
+.my-btn{
+  background-color: #007bff;
+  color: #fff;
+  border: none;
+  padding: 5px 15px;
+  border-radius: 4px;
+}
+.carousel-indicators{
+  gap: 5px;
+}
+.carousel-indicators.s_carousel_indicators_dots button{
+    height: 12px !important;
+    border-radius: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    width: 12px !important;
+
+}
+.leandix_full_width{
+  max-width: 100%;
+  padding: 0;
+  margin: 0;
+}
+
+/* Mặc định: ẩn arrow */
+.carousel.slide .s_carousel_arrow {
+    display: none !important;
+}
+
+/* Khi chọn Arrow = Default → Odoo gán class 's_carousel_default' */
+.carousel.slide.s_carousel_default .s_carousel_arrow {
+    display: block !important;
+}
+
+/* === Object Fit Options === */
+img.Object_fit_contain {
+  object-fit: contain !important;
+}
+
+img.Object_fit_cover {
+  object-fit: cover !important;
+}
+
+img.Object_fit_fill {
+  object-fit: fill !important;
+}
+
+img.Object_fit_none {
+  object-fit: none !important;
+}
+
+img.Object_fit_scale-down {
+  object-fit: scale-down !important;
+}
+
+/* === Object Position Options === */
+img.Object_position_center {
+  object-position: center center !important;
+}
+
+img.Object_position_top {
+  object-position: top center !important;
+}
+
+img.Object_position_bottom {
+  object-position: bottom center !important;
+}
+
+img.Object_position_left {
+  object-position: left center !important;
+}
+
+img.Object_position_right {
+  object-position: right center !important;
+}
+.block_display_display {
+    display: block !important;
+}
+
+.block_display_flex {
+    display: flex !important;
+}
+
+.block_display_inline {
+    display: inline-block !important;
+}
+
+.row{
+ margin: 0;
+}
+.oe-hint.oe-command-temporary-hint{
+  font-size: 0 !important;
+}
+
+.overflow_visible{
+  overflow: visible !important;
+}
+.overflow_hidden{
+  overflow: hidden !important;
+}
+
+.overflow_scroll{
+  overflow: scroll !important;
+}
+
+.overflow_auto{
+  overflow: auto !important;
+}

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <template id="caren_hero_snippet" name="Caren Hero Section">
+        <section class="s_caren_hero_section oe_img_bg oe_bg_video oe_structure" 
+                 data-snippet="caren_hero_snippet" 
+                 data-youtube="y_sjoq_tP5A"> 
+                 <div class="bg_overlay">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-lg-7 col-md-10">
+                            <p class="tagline">ELECTRICAL SERVICES COMPANY</p>
+                            <h1 class="display-3 fw-bold my-3">Design that<br/>Delivers Results.</h1>
+                            <p class="lead">
+                                The environment is everything around us, including living and non-living things like land, water, and animals.
+                            </p>
+                            <div class="d-flex align-items-center gap-4 mt-4">
+                                <a href="#" class="btn btn-primary rounded-pill px-4 py-2">View Project</a>
+                                <div class="d-flex align-items-center">
+                                    <div class="user_avatars">
+                                        <img src="/web/image/res.users/1/image_128" class="user_avatar" alt="User 1"/>
+                                        <img src="/web/image/res.users/2/image_128" class="user_avatar" alt="User 2"/>
+                                        <img src="/web/image/res.partner/3/image_128" class="user_avatar" alt="User 3"/>
+                                    </div>
+                                    <div class="ms-2">
+                                        <div class="stars">
+                                            <i class="fa fa-star"/> <i class="fa fa-star"/> <i class="fa fa-star"/> <i class="fa fa-star"/> <i class="fa fa-star"/>
+                                        </div>
+                                        <span class="rating_text">4.8 rating</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </template>
+
+    <template id="caren_hero_snippet_add" inherit_id="website.snippets">
+        <xpath expr="//snippets[@id='snippet_content']" position="inside">
+            <t t-snippet="custom_website_builder.caren_hero_snippet" t-thumbnail="/custom_website_builder/static/src/img/snippets_thumb/hero.svg"/>
+        </xpath>
+    </template>
+</odoo>

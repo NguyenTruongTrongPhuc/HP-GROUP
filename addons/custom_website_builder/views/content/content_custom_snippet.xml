@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+<template id="leandix_column_snippet" name="Content Structure">
+   <section data-drop-in="true" data-drop-near="true" id="column_snippet_selector" class="s_custom_column container">
+        <div id="adding_items">
+            <div class="row">
+                <div class="custom-snippet-item o_draggable o_colored_level col-lg-3">
+                    <p>Column</p>
+                </div>
+                <div class="custom-snippet-item o_draggable o_colored_level col-lg-3">
+                    <p>Column</p>
+                </div>
+                <div class="custom-snippet-item o_draggable o_colored_level col-lg-3">
+                    <p>Column</p>
+                </div>
+                <div class="custom-snippet-item o_draggable o_colored_level col-lg-3">
+                    <p>Column</p>
+                </div>
+            </div>
+        </div>
+   </section>
+</template>
+
+<template id="leandix_carousel_snippet" name="Custom Carousel">
+  <section
+    class="s_carousel o_colored_level container"
+    data-snippet="carousel"
+    data-template="leandix_carousel_snippet">
+
+    <div id="carouselIndicators" class="carousel slide" data-bs-ride="carousel">
+
+      <!-- Dấu chấm chỉ số -->
+      <div class="carousel-indicators">
+        <button type="button"
+                data-bs-target="#carouselIndicators"
+                data-bs-slide-to="0"
+                class="active s_carousel_indicators_dots"
+                aria-current="true"
+                aria-label="Slide"/>
+      </div>
+
+      <!-- Slide nội dung -->
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <img src="/custom_website_builder/static/src/img/snippets_options/carousel.png"
+               class="d-block w-100" alt="Slide 1"/>
+        </div>
+      </div>
+
+      <!-- MŨI TÊN điều hướng -->
+      <button class="carousel-control-prev s_carousel_arrow"
+              type="button"
+              data-bs-target="#carouselIndicators"
+              data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"/>
+        <span class="visually-hidden">Previous</span>
+      </button>
+
+      <button class="carousel-control-next s_carousel_arrow"
+              type="button"
+              data-bs-target="#carouselIndicators"
+              data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"/>
+        <span class="visually-hidden">Next</span>
+      </button>
+
+    </div>
+  </section>
+</template>
+
+<!-- khi dùng class s_rating thì sẽ được hưởng các setting tương tự để có thể đặt vào các block 1 cách tự do -->
+<template id="leandix_block_snippet" name="Content Block">
+  <div id="block_snippet" class="s_text_highlight container">
+      <p placeholder="" class="o_default_snippet_text">Put Your Text In Here</p>
+  </div>
+</template>
+
+
+</odoo>

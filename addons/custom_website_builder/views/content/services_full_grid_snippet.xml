@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <template id="full_services_grid_snippet" name="Full Services Grid">
+        <section class="s_full_services_grid oe_structure" data-snippet="full_services_grid_snippet">
+            <div class="container">
+                <div class="row text-center mb-5">
+                    <div class="col-12">
+                        <p class="tagline">24/7 ELECTRICIAN SERVICES</p>
+                        <h2 class="display-5 fw-bold">Outstanding Residential &amp; Commercial Services</h2>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-lg-3 col-md-6 mb-4">
+                        <a href="#" class="service_card oe_img_bg" data-bg-src="/custom_website_builder/static/src/img/placeholder_service1.jpg">
+                            <div class="service_card_content">
+                                <h4>Emergency Electrical Services</h4>
+                                <p>We specialize in installing and designing indoor and outdoor lighting solutions.</p>
+                                <span class="details_link">More Details <i class="fa fa-arrow-right ms-2"/></span>
+                            </div>
+                        </a>
+                    </div>
+                    <div class="col-lg-3 col-md-6 mb-4">
+                        <a href="#" class="service_card oe_img_bg" data-bg-src="/custom_website_builder/static/src/img/placeholder_service2.jpg">
+                            <div class="service_card_content">
+                                <h4>Lighting &amp; Panel Upgrades</h4>
+                                <p>Regular electrical safety inspections help identify potential hazards and ensure.</p>
+                                <span class="details_link">More Details <i class="fa fa-arrow-right ms-2"/></span>
+                            </div>
+                        </a>
+                    </div>
+                    <div class="col-lg-3 col-md-6 mb-4">
+                        <a href="#" class="service_card oe_img_bg" data-bg-src="/custom_website_builder/static/src/img/placeholder_service3.jpg">
+                            <div class="service_card_content">
+                                <h4>Baseboard Heating Installation</h4>
+                                <p>Our team of qualified electricians can diagnose and repair electrical problems.</p>
+                                <span class="details_link">More Details <i class="fa fa-arrow-right ms-2"/></span>
+                            </div>
+                        </a>
+                    </div>
+                    <div class="col-lg-3 col-md-6 mb-4">
+                        <a href="#" class="service_card oe_img_bg" data-bg-src="/custom_website_builder/static/src/img/placeholder_service4.jpg">
+                            <div class="service_card_content">
+                                <h4>Electrical Repair &amp; Troubleshooting</h4>
+                                <p>Our team of qualified electricians can diagnose and repair electrical problems.</p>
+                                <span class="details_link">More Details <i class="fa fa-arrow-right ms-2"/></span>
+                            </div>
+                        </a>
+                    </div>
+                    <div class="col-lg-3 col-md-6 mb-4">
+                        <a href="#" class="service_card oe_img_bg" data-bg-src="/custom_website_builder/static/src/img/placeholder_service1.jpg">
+                            <div class="service_card_content">
+                                <h4>Outdoor and Motion Lighting</h4>
+                                <p>Regular electrical safety inspections help identify potential hazards and ensure.</p>
+                                <span class="details_link">More Details <i class="fa fa-arrow-right ms-2"/></span>
+                            </div>
+                        </a>
+                    </div>
+                    <div class="col-lg-3 col-md-6 mb-4">
+                        <a href="#" class="service_card oe_img_bg" data-bg-src="/custom_website_builder/static/src/img/placeholder_service2.jpg">
+                            <div class="service_card_content">
+                                <h4>EV Charging Station Installation</h4>
+                                <p>Our team of qualified electricians can diagnose and repair electrical problems.</p>
+                                <span class="details_link">More Details <i class="fa fa-arrow-right ms-2"/></span>
+                            </div>
+                        </a>
+                    </div>
+                    <div class="col-lg-3 col-md-6 mb-4">
+                        <a href="#" class="service_card oe_img_bg" data-bg-src="/custom_website_builder/static/src/img/placeholder_service3.jpg">
+                            <div class="service_card_content">
+                                <h4>Electrical Safety Inspections</h4>
+                                <p>Our team of qualified electricians can diagnose and repair electrical problems.</p>
+                                <span class="details_link">More Details <i class="fa fa-arrow-right ms-2"/></span>
+                            </div>
+                        </a>
+                    </div>
+                    <div class="col-lg-3 col-md-6 mb-4">
+                        <a href="#" class="service_card oe_img_bg" data-bg-src="/custom_website_builder/static/src/img/placeholder_service4.jpg">
+                            <div class="service_card_content">
+                                <h4>Digital Thermostat Installation</h4>
+                                <p>We specialize in installing and designing indoor and outdoor lighting solutions.</p>
+                                <span class="details_link">More Details <i class="fa fa-arrow-right ms-2"/></span>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </template>
+
+    <template id="full_services_grid_snippet_add" inherit_id="website.snippets">
+        <xpath expr="//snippets[@id='snippet_content']" position="inside">
+            <t t-snippet="custom_website_builder.full_services_grid_snippet" t-thumbnail="/custom_website_builder/static/src/img/snippets_thumb/full_grid.svg"/>
+        </xpath>
+    </template>
+</odoo>

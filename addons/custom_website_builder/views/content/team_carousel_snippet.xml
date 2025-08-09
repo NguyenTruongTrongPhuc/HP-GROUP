@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <template id="team_carousel_snippet" name="Team Carousel">
+        <section class="s_team_carousel oe_structure" data-snippet="team_carousel_snippet">
+            <div class="container">
+                <div class="row text-center mb-5">
+                    <div class="col-12">
+                        <p class="tagline">OUR TEAM LEADERS</p>
+                        <h2 class="display-5 fw-bold">Our Team Of Highly Trained<br/>&amp; Certified Electrical</h2>
+                    </div>
+                </div>
+                <div id="teamMemberCarousel" class="carousel slide" data-bs-ride="carousel">
+                    <div class="carousel-inner">
+                        <div class="carousel-item active">
+                            <div class="row">
+                                <div class="col-lg-3 col-md-6 mb-4"><div class="team_card"><div class="team_image_wrapper"><img src="/custom_website_builder/static/src/img/team_member1.jpg" class="img-fluid" alt="Deane Gonza"/><div class="social_overlay"><a href="#"><i class="fa fa-facebook"/></a><a href="#"><i class="fa fa-twitter"/></a><a href="#"><i class="fa fa-linkedin"/></a></div></div><div class="team_card_body"><h4>Deane Gonza</h4><p class="text-muted">Office Manager</p></div></div></div>
+                                <div class="col-lg-3 col-md-6 mb-4"><div class="team_card"><div class="team_image_wrapper"><img src="/custom_website_builder/static/src/img/team_member2.jpg" class="img-fluid" alt="Ronie Stevens"/><div class="social_overlay"><a href="#"><i class="fa fa-facebook"/></a><a href="#"><i class="fa fa-twitter"/></a><a href="#"><i class="fa fa-linkedin"/></a></div></div><div class="team_card_body"><h4>Ronie Stevens</h4><p class="text-muted">Electrician</p></div></div></div>
+                                <div class="col-lg-3 col-md-6 mb-4"><div class="team_card"><div class="team_image_wrapper"><img src="/custom_website_builder/static/src/img/team_member3.jpg" class="img-fluid" alt="Drew Cano"/><div class="social_overlay"><a href="#"><i class="fa fa-facebook"/></a><a href="#"><i class="fa fa-twitter"/></a><a href="#"><i class="fa fa-linkedin"/></a></div></div><div class="team_card_body"><h4>Drew Cano</h4><p class="text-muted">Master Electrician</p></div></div></div>
+                                <div class="col-lg-3 col-md-6 mb-4"><div class="team_card"><div class="team_image_wrapper"><img src="/custom_website_builder/static/src/img/team_member4.jpg" class="img-fluid" alt="Jacob Jones"/><div class="social_overlay"><a href="#"><i class="fa fa-facebook"/></a><a href="#"><i class="fa fa-twitter"/></a><a href="#"><i class="fa fa-linkedin"/></a></div></div><div class="team_card_body"><h4>Jacob Jones</h4><p class="text-muted">Electrician</p></div></div></div>
+                            </div>
+                        </div>
+                        <div class="carousel-item">
+                            <div class="row">
+                                <div class="col-lg-3 col-md-6 mb-4"><div class="team_card"><div class="team_image_wrapper"><img src="/custom_website_builder/static/src/img/team_member5.jpg" class="img-fluid" alt="Sonnah Ruiz"/><div class="social_overlay"><a href="#"><i class="fa fa-facebook"/></a><a href="#"><i class="fa fa-twitter"/></a><a href="#"><i class="fa fa-linkedin"/></a></div></div><div class="team_card_body"><h4>Sonnah Ruiz</h4><p class="text-muted">Office Manager</p></div></div></div>
+                                <div class="col-lg-3 col-md-6 mb-4"><div class="team_card"><div class="team_image_wrapper"><img src="/custom_website_builder/static/src/img/team_member6.jpg" class="img-fluid" alt="Robert Fox"/><div class="social_overlay"><a href="#"><i class="fa fa-facebook"/></a><a href="#"><i class="fa fa-twitter"/></a><a href="#"><i class="fa fa-linkedin"/></a></div></div><div class="team_card_body"><h4>Robert Fox</h4><p class="text-muted">Pearltri</p></div></div></div>
+                                <div class="col-lg-3 col-md-6 mb-4"><div class="team_card"><div class="team_image_wrapper"><img src="/custom_website_builder/static/src/img/team_member3.jpg" class="img-fluid" alt="Drew Cano"/><div class="social_overlay"><a href="#"><i class="fa fa-facebook"/></a><a href="#"><i class="fa fa-twitter"/></a><a href="#"><i class="fa fa-linkedin"/></a></div></div><div class="team_card_body"><h4>Drew Cano</h4><p class="text-muted">Master Electrician</p></div></div></div>
+                                <div class="col-lg-3 col-md-6 mb-4"><div class="team_card"><div class="team_image_wrapper"><img src="/custom_website_builder/static/src/img/team_member2.jpg" class="img-fluid" alt="Ronie Stevens"/><div class="social_overlay"><a href="#"><i class="fa fa-facebook"/></a><a href="#"><i class="fa fa-twitter"/></a><a href="#"><i class="fa fa-linkedin"/></a></div></div><div class="team_card_body"><h4>Ronie Stevens</h4><p class="text-muted">Electrician</p></div></div></div>
+                            </div>
+                        </div>
+                    </div>
+                    <button class="carousel-control-prev" type="button" data-bs-target="#teamMemberCarousel" data-bs-slide="prev"><span class="fa fa-chevron-left" aria-hidden="true"/></button>
+                     <button class="carousel-control-next" type="button" data-bs-target="#teamMemberCarousel" data-bs-slide="next"><span class="fa fa-chevron-right" aria-hidden="true"/></button>
+                </div>
+            </div>
+        </section>
+    </template>
+
+    <template id="team_carousel_snippet_add" inherit_id="website.snippets">
+        <xpath expr="//snippets[@id='snippet_content']" position="inside">
+            <t t-snippet="custom_website_builder.team_carousel_snippet" t-thumbnail="/custom_website_builder/static/src/img/snippets_thumb/team_carousel.svg"/>
+        </xpath>
+    </template>
+</odoo>

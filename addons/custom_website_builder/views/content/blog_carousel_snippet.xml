@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <template id="blog_carousel_snippet" name="Blog Posts Carousel">
+        <section class="s_blog_carousel oe_structure" data-snippet="blog_carousel_snippet">
+            <div class="container">
+                <div class="row text-center mb-5">
+                    <div class="col-12">
+                        <p class="tagline">BLOGS &amp; ARTICLES</p>
+                        <h2 class="display-5 fw-bold">Recent Blog Posts And News Insight</h2>
+                    </div>
+                </div>
+                <div id="blogPostsCarousel" class="carousel slide" data-bs-ride="carousel">
+                    <div class="carousel-inner">
+                        <div class="carousel-item active">
+                            <div class="row">
+                                <div class="col-lg-4 col-md-6 mb-4 d-flex"><div class="blog_card"><div class="blog_image_wrapper"><img src="/custom_website_builder/static/src/img/placeholder_blog1.jpg" class="img-fluid" alt="Blog 1"/><span class="category_tag">Home Appliance</span></div><div class="blog_card_body"><div class="meta_info"><span>May 14, 2025</span> / <span>3 Comments</span></div><h3><a href="#">Building Management Systems What, Who &amp; Why?</a></h3></div></div></div>
+                                <div class="col-lg-4 col-md-6 mb-4 d-flex"><div class="blog_card"><div class="blog_image_wrapper"><img src="/custom_website_builder/static/src/img/placeholder_blog2.jpg" class="img-fluid" alt="Blog 2"/><span class="category_tag">Uncategorized</span></div><div class="blog_card_body"><div class="meta_info"><span>May 14, 2025</span> / <span>3 Comments</span></div><h3><a href="#">Why Routine Electrical Maintenance Can Save You...</a></h3></div></div></div>
+                                <div class="col-lg-4 col-md-6 mb-4 d-flex"><div class="blog_card"><div class="blog_image_wrapper"><img src="/custom_website_builder/static/src/img/placeholder_blog3.jpg" class="img-fluid" alt="Blog 3"/><span class="category_tag">Commercial</span></div><div class="blog_card_body"><div class="meta_info"><span>May 14, 2025</span> / <span>3 Comments</span></div><h3><a href="#">Electrical Panel Upgrades: When And Why You Need One</a></h3></div></div></div>
+                            </div>
+                        </div>
+                        <div class="carousel-item">
+                            <div class="row">
+                                <div class="col-lg-4 col-md-6 mb-4 d-flex"><div class="blog_card"><div class="blog_image_wrapper"><img src="/custom_website_builder/static/src/img/placeholder_blog1.jpg" class="img-fluid" alt="Blog 4"/><span class="category_tag">Home Appliance</span></div><div class="blog_card_body"><div class="meta_info"><span>May 12, 2025</span> / <span>5 Comments</span></div><h3><a href="#">Another Great Blog Post Title Goes Here</a></h3></div></div></div>
+                                <div class="col-lg-4 col-md-6 mb-4 d-flex"><div class="blog_card"><div class="blog_image_wrapper"><img src="/custom_website_builder/static/src/img/placeholder_blog2.jpg" class="img-fluid" alt="Blog 5"/><span class="category_tag">Uncategorized</span></div><div class="blog_card_body"><div class="meta_info"><span>May 11, 2025</span> / <span>2 Comments</span></div><h3><a href="#">Exploring The Future of Electrical Systems</a></h3></div></div></div>
+                                <div class="col-lg-4 col-md-6 mb-4 d-flex"><div class="blog_card"><div class="blog_image_wrapper"><img src="/custom_website_builder/static/src/img/placeholder_blog3.jpg" class="img-fluid" alt="Blog 6"/><span class="category_tag">Commercial</span></div><div class="blog_card_body"><div class="meta_info"><span>May 10, 2025</span> / <span>8 Comments</span></div><h3><a href="#">A Guide to Smart Home Installation</a></h3></div></div></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="carousel-controls d-flex justify-content-center gap-2 mt-4">
+                        <button class="btn btn-secondary" type="button" data-bs-target="#blogPostsCarousel" data-bs-slide="prev"><i class="fa fa-arrow-left"/></button>
+                        <button class="btn btn-secondary" type="button" data-bs-target="#blogPostsCarousel" data-bs-slide="next"><i class="fa fa-arrow-right"/></button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </template>
+
+    <template id="blog_carousel_snippet_add" inherit_id="website.snippets">
+        <xpath expr="//snippets[@id='snippet_content']" position="inside">
+            <t t-snippet="custom_website_builder.blog_carousel_snippet" t-thumbnail="/custom_website_builder/static/src/img/snippets_thumb/blog_carousel.svg"/>
+        </xpath>
+    </template>
+</odoo>

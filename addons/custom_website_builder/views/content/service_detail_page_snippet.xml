@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <template id="service_detail_page_snippet" name="Service Detail Page">
+        <section class="s_service_detail_page oe_structure" data-snippet="service_detail_page_snippet">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-4">
+                        <div class="sticky-column">
+                            <div class="side-box">
+                                <h4>Quick Services</h4>
+                                <ul class="list-unstyled quick-services-list">
+                                    <li><a href="#">Electrical Repair &amp; Troubleshooting</a></li>
+                                    <li><a href="#">Baseboard Heating Installation</a></li>
+                                    <li><a href="#">Digital Thermostat Installation</a></li>
+                                    <li><a href="#">Outdoor and Motion Lighting</a></li>
+                                    <li><a href="#">Lighting &amp; Panel Upgrades</a></li>
+                                    <li><a href="#">EV Charging Station Installation</a></li>
+                                    <li><a href="#">Emergency Electrical Services</a></li>
+                                    <li><a href="#">Electrical Safety Inspections</a></li>
+                                </ul>
+                            </div>
+                            <div class="side-box brochure-box text-center mt-4">
+                                <img src="/custom_website_builder/static/src/img/brochure_illustration.png" class="img-fluid mb-3" alt="Brochures"/>
+                                <h4>Download Brochures</h4>
+                                <p class="text-muted">Please download our document to see specific data of the service and how we work.</p>
+                                <a href="#" class="btn btn-primary rounded-pill w-100">Get A Copy <i class="fa fa-copy ms-2"/></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-8">
+                        <div class="content-section">
+                            <img src="/custom_website_builder/static/src/img/placeholder_about_service.jpg" class="img-fluid rounded-3 mb-4" alt="Service Details"/>
+                            <h3>About The Service</h3>
+                            <p class="text-muted">Organic traffic growth is all about attracting more visitors to your website through unpaid search engine results. This is achieved primarily through a strategic approach to Search Engine Optimization. Here's a breakdown of key strategies to consider for organic traffic growth Plan a content calendar with a mix of blog posts, infographics, videos, and other formats.</p>
+                            <p class="text-muted">We can work with your existing website if it's technically sound and meets your needs. If necessary, we can also recommend and implement improvements or a complete redesign to enhance performance and user experience. The timeline for seeing results can vary depending on the services you choose.</p>
+                        </div>
+                        <div class="content-section">
+                             <h3>Why Choose Us</h3>
+                             <p class="text-muted">Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Ut tristique pretium tellus, sed fermentum est vestibulum id. Aenean semper, odio sed fringilla blandit, nisl nulla placerat mauris.</p>
+                             <div class="row mt-4">
+                                <div class="col-md-6 mb-4"><div class="feature_item"><i class="fa fa-clock-o"/><div><h5>24/7 Availability</h5><p class="text-muted">Our team always available to provide better and quick solution for electrical service needs.</p></div></div></div>
+                                <div class="col-md-6 mb-4"><div class="feature_item"><i class="fa fa-dollar"/><div><h5>Affordable Price</h5><p class="text-muted">All our electrical services available in affordable prices never pay extra amount after any services.</p></div></div></div>
+                                <div class="col-md-6 mb-4"><div class="feature_item"><i class="fa fa-bolt"/><div><h5>Fast And Reliable</h5><p class="text-muted">Illuminate your surroundings with our energy-efficient and aesthetically pleasing lighting.</p></div></div></div>
+                                <div class="col-md-6 mb-4"><div class="feature_item"><i class="fa fa-cogs"/><div><h5>Commitment To Innovation</h5><p class="text-muted">We use only the best electrical components for long-lasting and.</p></div></div></div>
+                             </div>
+                        </div>
+                        <div class="content-section">
+                            <h3>Services Offered</h3>
+                            <p class="text-muted">In addition to residential and commercial projects, our portfolio also includes community developments that focus on enhancing local engagement. One notable project is a vibrant community center designed to host events and activities, fostering a sense of belonging among residents.</p>
+                            <div class="row align-items-center my-4">
+                                <div class="col-md-6"><img src="/custom_website_builder/static/src/img/placeholder_service_offered.jpg" class="img-fluid rounded-3" alt="Services Offered"/></div>
+                                <div class="col-md-6">
+                                    <ul class="list-unstyled services_list">
+                                        <li><i class="fa fa-check-circle me-2"/>Energy-Efficient solutions to reduce costs</li>
+                                        <li><i class="fa fa-check-circle me-2"/>Seamless installation with minimal disruption</li>
+                                        <li><i class="fa fa-check-circle me-2"/>Home Automation Integration</li>
+                                        <li><i class="fa fa-check-circle me-2"/>Waterproofing leak prevention technology</li>
+                                        <li><i class="fa fa-check-circle me-2"/>Expert maintenance plans for longevity</li>
+                                        <li><i class="fa fa-check-circle me-2"/>Customer-centric focus</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="content-section">
+                            <h3>Popular Questions</h3>
+                            <div class="faq-list mt-4">
+                                <div class="faq-item">
+                                    <h4>Are Your Electricians Licensed And Insured?</h4>
+                                    <p class="text-muted">Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Quis ipsum suspendisse ultrices gravida.</p>
+                                </div>
+                                <div class="faq-item">
+                                    <h4>Do You Provide Emergency Electrical Services?</h4>
+                                    <p class="text-muted">Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Quis ipsum suspendisse ultrices gravida.</p>
+                                </div>
+                                <div class="faq-item">
+                                    <h4>How Much Do Your Services Cost?</h4>
+                                    <p class="text-muted">Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Quis ipsum suspendisse ultrices gravida.</p>
+                                </div>
+                                <div class="faq-item">
+                                    <h4>Can You Help With Energy-Efficient Upgrades?</h4>
+                                    <p class="text-muted">Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Quis ipsum suspendisse ultrices gravida.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </template>
+    
+    <template id="service_detail_page_snippet_add" inherit_id="website.snippets">
+        <xpath expr="//snippets[@id='snippet_content']" position="inside">
+            <t t-snippet="custom_website_builder.service_detail_page_snippet" t-thumbnail="/custom_website_builder/static/src/img/snippets_thumb/service_detail.svg"/>
+        </xpath>
+    </template>
+</odoo>
