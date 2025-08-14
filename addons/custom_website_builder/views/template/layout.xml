@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <template id="template_header_caren" name="Caren Header Structure">
+        <header class="s_leandix_navigation s_caren_style o_header_fixed">
+            <nav class="navbar navbar-expand-lg container">
+                <a href="/" class="navbar-brand">
+                    <img src="/web/static/src/img/placeholder.png" alt="Logo" style="max-height: 40px;"/>
+                </a>
+                <div class="collapse navbar-collapse">
+                    <ul class="navbar-nav mx-auto" id="top_menu">
+                        <t t-foreach="website.menu_root.child_id" t-as="menu">
+                            <t t-call="website.navbar_nav_item"/>
+                        </t>
+                    </ul>
+                </div>
+                <div class="d-flex align-items-center gap-4">
+                    <div class="d-flex align-items-center gap-3 text-white contact-info">
+                        <i class="fa fa-headphones fs-2"/>
+                        <div>
+                            <small class="d-block lh-1">Need Help?</small>
+                            <strong class="d-block lh-1">(+480) 123 456 789</strong>
+                        </div>
+                    </div>
+                    <a href="#" class="btn btn_get_quote fw-bold text-white rounded-pill">Get a Quote</a>
+                    <a href="#" class="text-white fs-4 sidebar-toggler-btn">
+                        <i class="fa fa-ellipsis-v"/>
+                    </a>
+                </div>
+            </nav>
+            <div class="leandix_sidebar">
+                <a href="#" class="sidebar-close-btn">&#215;</a>
+                <a href="#">Home</a>
+                <a href="#">About Us</a>
+                <a href="#">Services</a>
+                <a href="#">Pages</a>
+                <a href="#">Blog</a>
+                <a href="#">Contact Us</a>
+            </div>
+            <div class="leandix_sidebar_overlay"/>
+        </header>
+    </template>
+
+    <template id="template_footer_caren" name="Caren Footer Structure">
+        <footer id="my_footer" class="s_main_footer o_footer">
+            <div class="pre_footer" style="background-image: url('/custom_website_builder/static/src/img/banner-last.jpg');">
+                <div class="container text-center">
+                    <p class="tagline">WORK WITH US</p>
+                    <h2 class="display-5 fw-bold my-3">Providing Reliable Building Service<br/>Automation Solutions</h2>
+                    <a href="#" class="btn btn-primary rounded-pill px-4 py-2 mt-3">
+                        Get in Touch <i class="fa fa-arrow-right ms-2"/>
+                    </a>
+                </div>
+            </div>
+            <div class="main_footer_content">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-lg-5 col-md-12 mb-4"><h5 class="logo_text">CAREN</h5><p class="text-muted">We have a workforce of 20+ with a wealth of industry knowledge, allowing us to deliver high quality projects to clients nationwide.</p><div class="social_icons"><a href="#"><i class="fa fa-facebook"/></a><a href="#"><i class="fa fa-twitter"/></a><a href="#"><i class="fa fa-linkedin"/></a><a href="#"><i class="fa fa-instagram"/></a></div></div>
+                        <div class="col-lg-2 col-md-6 mb-4"><h5>Extra Links</h5><ul class="list-unstyled"><li><a href="#">About Us</a></li><li><a href="#">Projects</a></li><li><a href="#">Careers</a></li><li><a href="#">Blog</a></li><li><a href="#">Privacy Policy</a></li></ul></div>
+                        <div class="col-lg-2 col-md-6 mb-4"><h5>Useful Links</h5><ul class="list-unstyled"><li><a href="#">Services</a></li><li><a href="#">Pricing</a></li><li><a href="#">Team</a></li><li><a href="#">Contact</a></li><li><a href="#">Terms of use</a></li></ul></div>
+                        <div class="col-lg-3 col-md-12 mb-4"><h5>Subscribe</h5><p class="text-muted">Subscribe to our newsletter to receive latest news on our services.</p><form action="#" class="newsletter_form"><input type="email" placeholder="Email Address"/><button type="submit"><i class="fa fa-arrow-right"/></button></form><div class="form-check mt-3"><input class="form-check-input" type="checkbox" value="" id="privacyCheck"/><label class="form-check-label text-muted" for="privacyCheck">I agree to the <a href="#" class="text-white">Privacy Policy</a></label></div></div>
+                    </div>
+                </div>
+            </div>
+            <div class="footer_bottom">
+                <div class="container d-flex justify-content-between"><span>© Copyright 2025 Caren. All rights reserved.</span><span><a href="#" class="me-3">Privacy Policy</a><a href="#">Terms &amp; Condition</a></span></div>
+            </div>
+        </footer>
+    </template>
+
+    <template id="custom_layout" inherit_id="website.layout" name="Custom Layout" priority="1000">
+        <xpath expr="//t[@t-name='website.header']" position="replace">
+            <t t-name="website.header" t-call="custom_website_builder.template_header_caren"/>
+        </xpath>
+        <xpath expr="//t[@t-name='website.footer']" position="replace">
+            <t t-name="website.footer" t-call="custom_website_builder.template_footer_caren"/>
+        </xpath>
+    </template>
+</odoo>

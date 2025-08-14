@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <template id="blog_grid_snippet" name="Blog Grid">
+        <section class="s_blog_grid oe_structure">
+            <div class="container py-5">
+                <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+                    <div class="col">
+                        <div class="blog-card h-100">
+                            <div class="card-image-wrapper">
+                                <a href="#"><img src="/custom_website_builder/static/src/img/blog_post_1.jpg" class="card-img-top" alt="Blog Post 1"/></a>
+                                <span class="category-tag">Accessories</span>
+                            </div>
+                            <div class="card-body">
+                                <p class="card-meta">
+                                    <span><i class="fa fa-calendar me-1"/> May 14, 2025</span>
+                                    <span class="ms-3"><i class="fa fa-comments me-1"/> 3 Comments</span>
+                                </p>
+                                <h5 class="card-title mt-2">
+                                    <a href="#">The Role Of Smart Electrical Systems In Modern Homes</a>
+                                </h5>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="blog-card h-100">
+                            <div class="card-image-wrapper">
+                                <a href="#"><img src="/custom_website_builder/static/src/img/blog_post_2.jpg" class="card-img-top" alt="Blog Post 2"/></a>
+                                <span class="category-tag">Home Appliance</span>
+                            </div>
+                            <div class="card-body">
+                                <p class="card-meta">
+                                    <span><i class="fa fa-calendar me-1"/> May 14, 2025</span>
+                                    <span class="ms-3"><i class="fa fa-comments me-1"/> 3 Comments</span>
+                                </p>
+                                <h5 class="card-title mt-2">
+                                    <a href="#">How To Identify Signs Of Electrical Wear And Tear At...</a>
+                                </h5>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="blog-card h-100">
+                            <div class="card-image-wrapper">
+                                <a href="#"><img src="/custom_website_builder/static/src/img/blog_post_3.jpg" class="card-img-top" alt="Blog Post 3"/></a>
+                                <span class="category-tag">Accessories</span>
+                            </div>
+                            <div class="card-body">
+                                <p class="card-meta">
+                                    <span><i class="fa fa-calendar me-1"/> May 14, 2025</span>
+                                    <span class="ms-3"><i class="fa fa-comments me-1"/> 3 Comments</span>
+                                </p>
+                                <h5 class="card-title mt-2">
+                                    <a href="#">The Benefits And Energy Efficiency Of Lighting</a>
+                                </h5>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col">
+                         <div class="blog-card h-100">
+                            <div class="card-image-wrapper">
+                                <a href="#"><img src="/custom_website_builder/static/src/img/blog_post_4.jpg" class="card-img-top" alt="Blog Post 4"/></a>
+                                <span class="category-tag">Home Appliance</span>
+                            </div>
+                            <div class="card-body">
+                                <p class="card-meta">
+                                    <span><i class="fa fa-calendar me-1"/> May 14, 2025</span>
+                                    <span class="ms-3"><i class="fa fa-comments me-1"/> 3 Comments</span>
+                                </p>
+                                <h5 class="card-title mt-2">
+                                    <a href="#">Building Management Systems What, Who &amp; Why?</a>
+                                </h5>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col">
+                         <div class="blog-card h-100">
+                            <div class="card-image-wrapper">
+                                <a href="#"><img src="/custom_website_builder/static/src/img/blog_post_5.jpg" class="card-img-top" alt="Blog Post 5"/></a>
+                                <span class="category-tag">Uncategorized</span>
+                            </div>
+                            <div class="card-body">
+                                <p class="card-meta">
+                                    <span><i class="fa fa-calendar me-1"/> May 14, 2025</span>
+                                    <span class="ms-3"><i class="fa fa-comments me-1"/> 3 Comments</span>
+                                </p>
+                                <h5 class="card-title mt-2">
+                                    <a href="#">Why Routine Electrical Maintenance Can Save You...</a>
+                                </h5>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="blog-card h-100">
+                            <div class="card-image-wrapper">
+                                <a href="#"><img src="/custom_website_builder/static/src/img/blog_post_6.jpg" class="card-img-top" alt="Blog Post 6"/></a>
+                                <span class="category-tag">Accessories</span>
+                            </div>
+                            <div class="card-body">
+                                <p class="card-meta">
+                                    <span><i class="fa fa-calendar me-1"/> May 14, 2025</span>
+                                    <span class="ms-3"><i class="fa fa-comments me-1"/> 3 Comments</span>
+                                </p>
+                                <h5 class="card-title mt-2">
+                                    <a href="#">Electrical Panel Upgrades: When And Why You Need One</a>
+                                </h5>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <nav aria-label="Page navigation" class="mt-5 pt-3">
+                    <ul class="pagination justify-content-center">
+                        <li class="page-item active" aria-current="page">
+                            <a class="page-link" href="#">1</a>
+                        </li>
+                        <li class="page-item"><a class="page-link" href="#">2</a></li>
+                        <li class="page-item">
+                            <a class="page-link" href="#" aria-label="Next">
+                                <i class="fa fa-angle-right"/>
+                            </a>
+                        </li>
+                    </ul>
+                </nav>
+            </div>
+        </section>
+    </template>
+
+    <template id="blog_grid_snippet_add" inherit_id="website.snippets">
+        <xpath expr="//snippets[@id='snippet_content']" position="inside">
+            <t t-snippet="custom_website_builder.blog_grid_snippet" t-thumbnail="/custom_website_builder/static/src/img/snippets_thumb/blog_grid.svg"/>
+        </xpath>
+    </template>
+</odoo>

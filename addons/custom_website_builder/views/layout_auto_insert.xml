@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <template id="auto_insert_header" inherit_id="website.layout" name="Auto Insert Header" active="true" priority="1000">
+        <xpath expr="//div[@id='wrapwrap']/header" position="replace">
+            <t t-call="custom_website_builder.template_header_caren"/>
+        </xpath>
+    </template>
+
+    <template id="auto_insert_footer" inherit_id="website.layout" name="Auto Insert Footer" active="true" priority="1000">
+         <xpath expr="//div[@id='wrapwrap']/footer" position="replace">
+            <t t-call="custom_website_builder.template_footer_caren"/>
+        </xpath>
+    </template>
+</odoo>

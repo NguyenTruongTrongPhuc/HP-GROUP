@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <odoo>
     <template id="logo_scroller_snippet" name="Logo Scroller">
-        <section class="s_logo_scroller oe_structure" data-snippet="logo_scroller_snippet">
-            <div class="container">
+        <section class="s_logo_scroller oe_structure">
+            <div class="container-fluid">
                 <div class="top_border"/>
                 <div class="scroller_wrapper">
                     <div class="scroller_track">

@@ -36,10 +36,28 @@
 .s_caren_hero_section .rating_text { font-size: 0.9em; }
 
 /* === Features Section === */
+
 .s_caren_features_wrapper {
-    padding: 100px 0;
     background-color: #ffffff;
+    /* Tạo một khoảng trống lớn 120px ở phía trên, bên trong nền trắng */
+    padding-top: 120px; 
+    padding-bottom: 100px;
+    position: relative; /* Cần thiết để các thẻ con không bị tràn */
+
+    /* Bo tròn 2 góc trên cho đẹp mắt */
+    border-top-left-radius: 40px;
+    border-top-right-radius: 40px;
 }
+
+/* Chỉ kéo container chứa 4 thẻ lên trên */
+.s_caren_features .container {
+    /* Kéo container lên trên một khoảng = padding-top + khoảng chồng lớp mong muốn */
+    /* 120px (padding) + 80px (chồng lớp) = 200px */
+    margin-top: -200px; 
+    position: relative;
+    z-index: 10;
+}
+
 .s_caren_features .feature_card {
     background-color: #f8f9fa;
     padding: 40px;
@@ -50,12 +68,17 @@
     justify-content: center;
     height: 100%;
     border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.07);
 }
+
 .s_caren_features .feature_card:hover {
     transform: translateY(-10px);
-    box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.1);
 }
-.s_caren_features .feature_card i { color: #f8ae25; }
+
+.s_caren_features .feature_card i { 
+    color: #f8ae25; 
+}
 
 /* === About Us Section === */
 .s_caren_about_us_wrapper {

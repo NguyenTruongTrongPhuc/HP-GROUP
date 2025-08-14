@@ -1,30 +1,29 @@
-<!-- custom_website_builder/views/custom_navbar.xml -->
+<?xml version="1.0" encoding="utf-8"?>
 <odoo>
-    <template id="template_header_custom_navbar" name="Custom Navbar Header" inherit_id="website.layout">
+    <template id="template_header_custom_navbar" name="Custom Navbar Header" inherit_id="website.layout" priority="1000">
         <xpath expr="//header" position="replace">
             <header class="o_header_custom" t-attf-class="{{ editable and ' o_editable' or '' }}">
                 <nav class="navbar navbar-expand-lg navbar-light bg-light">
                     <div class="container">
                         <a data-name="Navbar Logo" href="/" class="navbar-brand logo mx-auto mw-100">
                             <span role="img"
-                                aria-label="Logo of My Website"
-                                title="My Website"
-                                data-oe-model="website"
-                                data-oe-id="1"
-                                data-oe-field="logo"
-                                data-oe-type="image"
-                                data-oe-expression="website.logo"
-                                class="o_editable"
-                                contenteditable="false">
+                                  aria-label="Logo of My Website"
+                                  title="My Website"
+                                  data-oe-model="website"
+                                  data-oe-id="1"
+                                  data-oe-field="logo"
+                                  data-oe-type="image"
+                                  data-oe-expression="website.logo"
+                                  class="o_editable"
+                                  contenteditable="false">
                                 <img t-att-src="'/web/image/website/%d/logo' % website.id"
-                                    class="img img-fluid"
-                                    width="95"
-                                    height="40"
-                                    alt="My Website"
-                                    loading="lazy"/>
+                                     class="img img-fluid"
+                                     width="95"
+                                     height="40"
+                                     alt="My Website"
+                                     loading="lazy"/>
                             </span>
                         </a>
-
                     </div>
                 </nav>
             </header>

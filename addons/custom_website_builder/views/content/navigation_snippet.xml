@@ -29,20 +29,11 @@
             </nav>
             <div class="leandix_sidebar">
                 <a href="#" class="sidebar-close-btn">&#215;</a>
-                <a href="#">Home</a>
-                <a href="#">About Us</a>
-                <a href="#">Services</a>
-                <a href="#">Pages</a>
-                <a href="#">Blog</a>
-                <a href="#">Contact Us</a>
+                <t t-foreach="website.menu_root.child_id" t-as="menu">
+                    <a t-att-href="menu.url"><span t-field="menu.name"/></a>
+                </t>
             </div>
             <div class="leandix_sidebar_overlay"/>
         </header>
-    </template>
-
-    <template id="force_caren_header" inherit_id="website.layout" name="Force Caren Header" active="true">
-        <xpath expr="//header" position="replace">
-            <t t-call="custom_website_builder.template_header_caren"/>
-        </xpath>
     </template>
 </odoo>

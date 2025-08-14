@@ -1,44 +1,35 @@
 <?xml version="1.0" encoding="utf-8"?>
 <odoo>
     <template id="specialized_services_snippet" name="Specialized Services">
-        <section class="s_specialized_services oe_structure" data-snippet="specialized_services_snippet">
-            <svg width="0" height="0" style="position: absolute;">
-              <defs>
-                <clipPath id="lightning-bolt-clip" clipPathUnits="objectBoundingBox">
-                  <path d="M0.05,0 C0.022,0,0,0.022,0,0.05 V0.95 C0,0.978,0.022,1,0.05,1 H0.95 C0.978,1,1,0.978,1,0.95 V0.6 L0.85,0.45 L1,0.3 V0.05 C1,0.022,0.978,0,0.95,0 H0.05 Z"></path>
-                </clipPath>
-              </defs>
-            </svg>
-
+        <section class="s_specialized_services oe_structure">
             <div class="container">
                 <div class="row align-items-center">
                     <div class="col-lg-6">
-                        <img src="/custom_website_builder/static/src/img/placeholder_specialized1.jpg" class="img-fluid left_image" alt="Electricians at panel"/>
+                        <img src="/custom_website_builder/static/src/img/placeholder_specialized1.jpg" class="img-fluid rounded" alt="Electricians at panel"/>
                     </div>
-                    <div class="col-lg-6 ps-lg-5 right-column">
-                        <img src="/custom_website_builder/static/src/img/placeholder_specialized2.jpg" class="cutout_image" alt="Cutout background"/>
 
-                        <div class="content_wrapper">
-                            <p class="tagline">HOW WE CAN HELP</p>
-                            <h2 class="display-5 fw-bold my-3">Experienced Electrical Contractor, Specializing In Electrical Automation Construction Services</h2>
-                            <p class="text-muted">We install, Design, Manufacture, and Support with a professional yet personal touch and a core value to be as easy to deal with as possible so that you can trust us to look after your business with minimum fuss.</p>
-                            <div class="row align-items-end mt-4">
-                                <div class="col-md-4">
-                                    <div class="experience_badge">
-                                        <span class="display-4 fw-bold">30</span>
-                                        <span>+Years<br/>Experience</span>
-                                    </div>
-                                </div>
-                                <div class="col-md-8">
-                                    <ul class="list-unstyled services_list">
-                                        <li><i class="fa fa-check-circle me-2"/>Full-service electrical layout, design</li>
-                                        <li><i class="fa fa-check-circle me-2"/>Wiring and installation/upgrades</li>
-                                        <li><i class="fa fa-check-circle me-2"/>Emergency power solutions (generators)</li>
-                                        <li><i class="fa fa-check-circle me-2"/>Virtually any electrical needs you have - just ask!</li>
-                                    </ul>
-                                </div>
+                    <div class="col-lg-6 ps-lg-5">
+                        <p class="tagline">HOW WE CAN HELP</p>
+                        <h2 class="fw-bold my-3">Experienced Electrical Contractor, Specializing In Electrical Automation Construction Services</h2>
+                        <p class="text-secondary">
+                            We Install, Design, Manufacture, and Support with a professional yet personal touch and a core value to be as easy to deal with as possible so that you can trust us to look after your business with minimum fuss. We are trusted by our customers to deliver tailored electrical control system installations in every environment and sector throughout the UK, with approval from several accreditation councils.
+                        </p>
+                        
+                        <div class="bottom_content_wrapper mt-4">
+                            <div class="experience_badge">
+                                <span class="experience_years">30</span>
+                                <span class="experience_text">+Years<br/>Experience</span>
                             </div>
-                            <a href="#" class="btn btn-dark rounded-pill mt-4 px-4 py-2">More About Us</a>
+                            <ul class="list-unstyled services_list ps-lg-4">
+                                <li><i class="fa fa-check-circle me-2"/>Full-service electrical layout, design</li>
+                                <li><i class="fa fa-check-circle me-2"/>Wiring and installation/upgrades</li>
+                                <li><i class="fa fa-check-circle me-2"/>Emergency power solutions (generators)</li>
+                                <li><i class="fa fa-check-circle me-2"/>Virtually any electrical needs you have - just ask!</li>
+                            </ul>
+                        </div>
+
+                        <div class="button_wrapper mt-4">
+                            <a href="#" class="btn btn-dark rounded-pill px-4 py-2 fw-bold">More About Us <i class="fa fa-chevron-right ms-2 small"/></a>
                         </div>
                     </div>
                 </div>

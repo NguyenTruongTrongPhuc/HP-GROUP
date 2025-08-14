@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
 <odoo>
     <template id="about_us_features_snippet" name="About Us Features">
-        <section class="s_about_features oe_structure" data-snippet="about_us_features_snippet">
+        <section class="s_about_features oe_structure">
             <div class="container">
                 <div class="row align-items-center">
-                    <div class="col-lg-6 pe-lg-5">
+                    <div class="col-lg-7 pe-lg-5">
                         <p class="tagline">WHY CHOOSE US?</p>
                         <h2 class="display-5 fw-bold my-3">Electrician Where Quality Meets Excellence In Electrical Solutions</h2>
-                        <p class="text-muted">
+                        <p class="text-secondary">
                             Our team of skilled electricians delivers top-quality services tailored to your needs. From ensuring electrical safety to enhancing energy efficiency, we're here to handle everything with precision and care.
                         </p>
                         <div class="feature-list mt-4">
@@ -15,27 +15,32 @@
                                 <div class="icon-wrapper">
                                     <i class="fa fa-cogs"/>
                                 </div>
-                                <div class="text-wrapper">
+                                <div class="text-wrapper ms-3">
                                     <h5>Individual Pricing</h5>
-                                    <p class="text-muted">We swiftly diagnose and rectify electrical issues, ensuring your safety and peace of mind.</p>
+                                    <p class="text-secondary mb-0">We swiftly diagnose and rectify electrical issues, ensuring your safety and peace of mind.</p>
                                 </div>
                             </div>
                             <div class="feature-item d-flex align-items-start">
                                 <div class="icon-wrapper">
                                     <i class="fa fa-bolt"/>
                                 </div>
-                                <div class="text-wrapper">
+                                <div class="text-wrapper ms-3">
                                     <h5>Fast And Reliable</h5>
-                                    <p class="text-muted">Illuminate your surroundings with our energy-efficient and aesthetically pleasing lighting.</p>
+                                    <p class="text-secondary mb-0">Illuminate your surroundings with our energy-efficient and aesthetically pleasing lighting.</p>
                                 </div>
                             </div>
                         </div>
-                        <a href="#" class="btn btn-dark rounded-pill px-4 py-2 mt-4">
-                            Get Started <i class="fa fa-arrow-right ms-2"/>
+                        <a href="#" class="btn btn-dark rounded-pill px-4 py-3 mt-4 fw-bold">
+                            Get Started <i class="fa fa-arrow-right ms-2 small"/>
                         </a>
                     </div>
-                    <div class="col-lg-6 mt-5 mt-lg-0">
-                        <img src="/custom_website_builder/static/src/img/placeholder_about_front.jpg" class="img-fluid rounded-3" alt="About Us Image"/>
+
+                    <div class="col-lg-5 mt-5 mt-lg-0">
+                        <div class="image-composition-wrapper">
+                            <img src="/custom_website_builder/static/src/img/placeholder_about_back.jpg" class="img-fluid back-image" alt="Secondary decorative image"/>
+
+                            <img src="/custom_website_builder/static/src/img/placeholder_about_front.jpg" class="img-fluid front-image" alt="Primary about us image"/>
+                        </div>
                     </div>
                 </div>
             </div>

@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <template id="testimonial_image_snippet" name="Testimonial With Image">
+        <section class="s_testimonial_image oe_structure" style="background-color: #ffffff;">
+            <div class="container py-5">
+                <div class="row align-items-end">
+                    <div class="col-lg-6">
+                        <img src="/custom_website_builder/static/src/img/testimonial_person.png" class="img-fluid" alt="Satisfied Client Testimonial"/>
+                    </div>
+
+                    <div class="col-lg-6 ps-lg-5">
+                        <p class="tagline">OUR CLIENT'S</p>
+                        <h2 class="display-5 fw-bold my-3">Here's What Our Clients Say</h2>
+
+                        <div class="rating_wrapper d-flex align-items-center my-4">
+                            <div class="rating_avatars d-flex">
+                                <img src="/custom_website_builder/static/src/img/avatar1.jpg" alt="Client 1" />
+                                <img src="/custom_website_builder/static/src/img/avatar2.jpg" alt="Client 2" />
+                                <img src="/custom_website_builder/static/src/img/avatar3.jpg" alt="Client 3" />
+                            </div>
+                            <div class="rating_stars mx-3">
+                                <i class="fa fa-star"/>
+                                <i class="fa fa-star"/>
+                                <i class="fa fa-star"/>
+                                <i class="fa fa-star"/>
+                                <i class="fa fa-star-half-o"/>
+                            </div>
+                            <span class="rating_text fw-bold">4.8 rating</span>
+                        </div>
+
+                        <blockquote class="testimonial_quote mt-4">
+                            " Consectetur adipiscing elit. Integer nunc viverra laoreet est the is porta pretium metus aliquam eget maecenas porta is nunc viverra Aenean pulvinar maximus leo "
+                        </blockquote>
+
+                        <div class="author_info d-flex align-items-center mt-4">
+                            <img src="/custom_website_builder/static/src/img/author_avatar.jpg" class="author_avatar" alt="Alex Rony"/>
+                            <div class="author_details ms-3">
+                                <h6 class="author_name fw-bold mb-0">Alex Rony</h6>
+                                <p class="author_title text-secondary mb-0">Fresh Design</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </template>
+
+    <template id="testimonial_image_snippet_add" inherit_id="website.snippets">
+        <xpath expr="//snippets[@id='snippet_content']" position="inside">
+            <t t-snippet="custom_website_builder.testimonial_image_snippet" t-thumbnail="/custom_website_builder/static/src/img/snippets_thumb/testimonials.svg"/>
+        </xpath>
+    </template>
+</odoo>

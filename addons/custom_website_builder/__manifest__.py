@@ -12,7 +12,7 @@
         'views/content/content_block_snippets.xml',
         'views/content/content_custom_snippet.xml',
         'views/content/snippets_options.xml',
-        'views/content/navigation_snippet.xml',
+        #'views/content/navigation_snippet.xml',
         'views/content/hero_snippet.xml',
         'views/content/features_snippet.xml',
         'views/content/about_us_snippet.xml',
@@ -25,7 +25,7 @@
         'views/content/testimonials_snippet.xml',
         'views/content/contact_form_snippet.xml',
         'views/content/blog_carousel_snippet.xml',
-        'views/content/footer_snippet.xml',
+        #'views/content/footer_snippet.xml',
         'views/content/about_banner_snippet.xml',
         'views/content/specialized_services_snippet.xml',
         'views/content/about_features_snippet.xml',
@@ -35,12 +35,21 @@
         'views/content/service_detail_page_snippet.xml',
         'views/content/product_grid_snippet.xml',
         'views/content/single_product_page_snippet.xml',
+        'views/content/testimonial_image_snippet.xml',
+        'views/content/product_tabs_snippet.xml',
+        'views/content/related_products_snippet.xml',
+        'views/content/blog_grid_snippet.xml',
+        'views/content/blog_post_page.xml',
+        'views/content/faq_snippet.xml',
+        'views/content/contact_form_map_snippet.xml',
+        #'views/layout_auto_insert.xml',
         # 'views/content/homepage_main_snippet.xml',
-        
+        #'views/layout.xml',
         # template
-        'views/template/templates_snippets_options.xml',
-        'views/template/website_templates.xml',
-        'views/template/theme_overrides.xml',
+        
+        # 'views/template/templates_snippets_options.xml',
+        # 'views/template/website_templates.xml',
+        # 'views/template/theme_overrides.xml',
     ],
     'assets': {
         'web.assets_frontend': [
@@ -52,6 +61,7 @@
             'custom_website_builder/static/src/css/custom_sections.css',
             'custom_website_builder/static/src/css/additional_sections.css',
             'custom_website_builder/static/src/js/snippets_js/active_menu.js',
+            #'custom_website_builder/static/src/js/snippets_js/solutions_animation.js',
         ],
         'website.assets_wysiwyg': [
             'custom_website_builder/static/src/js/snippets_js/options_function.js',

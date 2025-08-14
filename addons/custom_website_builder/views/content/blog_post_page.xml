@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <template id="blog_post_page_layout" name="Blog Post Page Layout">
+        <section class="s_blog_post_page oe_structure">
+            <div class="container py-5">
+                <div class="row">
+                    <div class="col-lg-8 blog-content-col">
+                        <article>
+                            <header class="post-header">
+                                <div class="post-categories">
+                                    <a href="#" class="category-tag">Accessories</a>
+                                    <a href="#" class="category-tag">Power Tools</a>
+                                </div>
+                                <p class="post-meta my-2">
+                                    <span><i class="fa fa-calendar me-1"/> May 14, 2025</span>
+                                    <span class="ms-3"><i class="fa fa-comments me-1"/> 3 Comments</span>
+                                </p>
+                                <h1 class="post-title fw-bold">The Role of Smart Electrical Systems in Modern Homes</h1>
+                            </header>
+
+                            <img src="/custom_website_builder/static/src/img/blog_detail_1.jpg" class="img-fluid rounded my-4" alt="Post featured image"/>
+
+                            <div class="post-body">
+                                <p class="lead">Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo.</p>
+                                <blockquote class="my-5">
+                                    <p>"Our skilled professionals are dedicated to delivering top-quality results using advanced tools and industry best practices."</p>
+                                    <cite>— Aaliyah Brown</cite>
+                                </blockquote>
+                                <p>Climate change remains one of the most significant threats, with rising global temperatures, melting ice caps, and increasingly frequent extreme weather events disrupting ecosystems and affecting biodiversity...</p>
+                                
+                                <div class="row my-4 g-3">
+                                    <div class="col-md-6"><img src="/custom_website_builder/static/src/img/blog_detail_2.jpg" class="img-fluid rounded" alt="Post image 2"/></div>
+                                    <div class="col-md-6"><img src="/custom_website_builder/static/src/img/blog_detail_3.jpg" class="img-fluid rounded" alt="Post image 3"/></div>
+                                </div>
+
+                                <h4 class="fw-bold">Working On Solar Landscape Lights</h4>
+                                <p>Photovoltaic cells that are charged during the day power solar landscape lighting. They are the easiest to install because they don't need any wiring. To completely charge, they need six to eight hours of direct sunlight each day.</p>
+                            </div>
+
+                            <footer class="post-footer mt-5">
+                                <div class="post-tags">
+                                    <a href="#" class="tag-link">Commercial</a>
+                                    <a href="#" class="tag-link">Explore</a>
+                                    <a href="#" class="tag-link">Marketing</a>
+                                </div>
+                            </footer>
+                        </article>
+
+                        <div class="post-navigation py-4 my-5 border-top border-bottom">
+                             <a href="#" class="prev-post-link text-decoration-none">
+                                <p class="mb-1 small text-secondary"><i class="fa fa-angle-left me-2"/> PREVIOUS POST</p>
+                                <h6 class="mb-0 fw-bold">How to Identify Signs of Electrical Wear and Tear at Home</h6>
+                             </a>
+                        </div>
+
+                        <section id="comments" class="comments-section">
+                            <h3 class="fw-bold mb-4">3 Comments</h3>
+                            <ul class="list-unstyled">
+                                <li class="comment-item">
+                                    <img src="/custom_website_builder/static/src/img/avatar1.jpg" class="comment-avatar" alt="User Avatar"/>
+                                    <div class="comment-content">
+                                        <div class="comment-meta">
+                                            <h6 class="comment-author">Nirbhay Singh</h6>
+                                            <p class="comment-date">May 14, 2025 at 2:04 am</p>
+                                        </div>
+                                        <p class="comment-text">Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt.</p>
+                                        <a href="#" class="comment-reply-link"><i class="fa fa-reply me-1"/> Reply</a>
+                                    </div>
+                                </li>
+                                 <li class="comment-item">
+                                    <img src="/custom_website_builder/static/src/img/avatar2.jpg" class="comment-avatar" alt="User Avatar"/>
+                                    <div class="comment-content">
+                                        <div class="comment-meta">
+                                            <h6 class="comment-author">Michella Ore</h6>
+                                            <p class="comment-date">May 14, 2025 at 2:04 am</p>
+                                        </div>
+                                        <p class="comment-text">Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit.</p>
+                                        <a href="#" class="comment-reply-link"><i class="fa fa-reply me-1"/> Reply</a>
+                                    </div>
+                                </li>
+                            </ul>
+                        </section>
+
+                        <section id="comment-form" class="comment-form-section mt-5 pt-5 border-top">
+                             <h3 class="fw-bold mb-2">Leave A Reply</h3>
+                             <p class="text-secondary small">Your email address will not be published. Required fields are marked *</p>
+                             <form>
+                                <div class="row">
+                                    <div class="col-md-4 mb-3"><input type="text" class="form-control" placeholder="Name *"/></div>
+                                    <div class="col-md-4 mb-3"><input type="email" class="form-control" placeholder="Email *"/></div>
+                                    <div class="col-md-4 mb-3"><input type="text" class="form-control" placeholder="Your Website"/></div>
+                                </div>
+                                <div class="mb-3"><textarea class="form-control" rows="6" placeholder="Comment"></textarea></div>
+                                <div class="form-check mb-4">
+                                    <input class="form-check-input" type="checkbox" value="" id="saveCommentInfo"/>
+                                    <label class="form-check-label" for="saveCommentInfo">Save my name, email, and website in this browser for the next time I comment.</label>
+                                </div>
+                                <button type="submit" class="btn btn-dark rounded-pill">Post Comment <i class="fa fa-chevron-right ms-2 small"/></button>
+                            </form>
+                        </section>
+                    </div>
+
+                    <div class="col-lg-4 blog-sidebar-col">
+                        <div class="sidebar-inner-wrapper">
+                            <div class="sidebar-widget">
+                                <form class="search-form position-relative">
+                                    <input type="search" class="form-control" placeholder="Search..."/>
+                                    <button type="submit" class="btn position-absolute end-0 top-0 h-100"><i class="fa fa-search"/></button>
+                                </form>
+                            </div>
+                            <div class="sidebar-widget">
+                                <h5 class="widget-title">Latest Post</h5>
+                                <ul class="list-unstyled latest-posts-list">
+                                    <li>
+                                        <a href="#" class="d-flex align-items-center">
+                                            <img src="/custom_website_builder/static/src/img/blog_thumb_1.jpg" alt="Post thumb"/>
+                                            <div class="post-info">
+                                                <p class="post-meta">May 14, 2025 - 3 Comments</p>
+                                                <h6>The Role of Smart Electrical...</h6>
+                                            </div>
+                                        </a>
+                                    </li>
+                                     <li>
+                                        <a href="#" class="d-flex align-items-center">
+                                            <img src="/custom_website_builder/static/src/img/blog_thumb_2.jpg" alt="Post thumb"/>
+                                            <div class="post-info">
+                                                <p class="post-meta">May 14, 2025 - 3 Comments</p>
+                                                <h6>How to Identify Signs of...</h6>
+                                            </div>
+                                        </a>
+                                    </li>
+                                </ul>
+                            </div>
+                            <div class="sidebar-widget">
+                                <h5 class="widget-title">Blog Categories</h5>
+                                <ul class="list-unstyled categories-list">
+                                    <li><a href="#">Accessories</a></li>
+                                    <li><a href="#">Electrical &amp; Lighting</a></li>
+                                    <li><a href="#">Home Appliance</a></li>
+                                    <li><a href="#">Power Tools</a></li>
+                                </ul>
+                            </div>
+                            <div class="sidebar-widget">
+                                <h5 class="widget-title">Tags</h5>
+                                <div class="tag-cloud">
+                                    <a href="#" class="tag-link">Bulb</a>
+                                    <a href="#" class="tag-link">Commercial</a>
+                                    <a href="#" class="tag-link">Energy</a>
+                                    <a href="#" class="tag-link">Explore</a>
+                                    <a href="#" class="tag-link">Insights</a>
+                                    <a href="#" class="tag-link">Marketing</a>
+                                    <a href="#" class="tag-link">Project</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </template>
+    
+    <template id="blog_post_page_add" inherit_id="website.snippets">
+        <xpath expr="//snippets[@id='snippet_content']" position="inside">
+            <t t-snippet="custom_website_builder.blog_post_page_layout" t-thumbnail="/custom_website_builder/static/src/img/snippets_thumb/blog_post_page.svg"/>
+        </xpath>
+    </template>
+</odoo>

@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <template id="faq_snippet" name="FAQ Static List">
+        <section class="s_faq_static oe_structure">
+            <div class="container py-5">
+                <div class="row text-center mb-5">
+                    <div class="col-12">
+                        <p class="tagline">REPAIR &amp; INSTALLATION</p>
+                        <h2 class="display-5 fw-bold">Frequently Asked Questions</h2>
+                    </div>
+                </div>
+                <div class="row g-4">
+                    <div class="col-lg-6">
+                        <div class="faq-item">
+                            <h5 class="faq-question">Our Mission Is To Design Innovative</h5>
+                            <p class="faq-answer">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Quis ipsum suspendisse ultrices gravida.</p>
+                        </div>
+                        <div class="faq-item">
+                            <h5 class="faq-question">What Is The Cost Electrical Repairs</h5>
+                            <p class="faq-answer">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Quis ipsum suspendisse ultrices gravida.</p>
+                        </div>
+                        <div class="faq-item">
+                            <h5 class="faq-question">We Will Continue To Build And Nurture</h5>
+                            <p class="faq-answer">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Quis ipsum suspendisse ultrices gravida.</p>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-6">
+                        <div class="faq-item">
+                            <h5 class="faq-question">Our Mission Is To Design Innovative</h5>
+                            <p class="faq-answer">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Quis ipsum suspendisse ultrices gravida.</p>
+                        </div>
+                        <div class="faq-item">
+                            <h5 class="faq-question">What Is The Cost Electrical Repairs</h5>
+                            <p class="faq-answer">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Quis ipsum suspendisse ultrices gravida.</p>
+                        </div>
+                        <div class="faq-item">
+                            <h5 class="faq-question">Office, Warehouse &amp; Parking Lot Lighting</h5>
+                            <p class="faq-answer">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Quis ipsum suspendisse ultrices gravida.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </template>
+
+    <template id="faq_snippet_add" inherit_id="website.snippets">
+        <xpath expr="//snippets[@id='snippet_content']" position="inside">
+            <t t-snippet="custom_website_builder.faq_snippet" t-thumbnail="/custom_website_builder/static/src/img/snippets_thumb/faq.svg"/>
+        </xpath>
+    </template>
+</odoo>

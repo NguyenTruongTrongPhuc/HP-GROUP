@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <template id="product_tabs_snippet" name="Product Info Tabs">
+        <section class="s_product_tabs oe_structure">
+            <div class="container py-5">
+                <ul class="nav nav-tabs" id="productInfoTabs" role="tablist">
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link active" id="description-tab" data-bs-toggle="tab" data-bs-target="#description-pane" type="button" role="tab" aria-controls="description-pane" aria-selected="true">Description</button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link" id="info-tab" data-bs-toggle="tab" data-bs-target="#info-pane" type="button" role="tab" aria-controls="info-pane" aria-selected="false">Additional Information</button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link" id="reviews-tab" data-bs-toggle="tab" data-bs-target="#reviews-pane" type="button" role="tab" aria-controls="reviews-pane" aria-selected="false">Reviews (5)</button>
+                    </li>
+                </ul>
+
+                <div class="tab-content pt-5" id="productInfoTabsContent">
+                    <div class="tab-pane fade show active" id="description-pane" role="tabpanel" aria-labelledby="description-tab">
+                        <p class="text-secondary">Must explain to you how all this mistaken idea of denouncing pleasure and praising pain was born and I will give you a complete account of the system, and expound the actual teachings of the great explorer of the truth, the master-builder of human happiness. No one rejects, dislikes, or avoids pleasure itself, because it is pleasure, but because those who do not know how to pursue pleasure rationally encounter consequences that are extremely painful.</p>
+                        <div class="row mt-4">
+                            <div class="col-md-6">
+                                <ul class="list-unstyled feature-list">
+                                    <li><i class="fa fa-check"/>1000 Watt / 10 Amps 240 V AC</li>
+                                    <li><i class="fa fa-check"/>Min Setting time: 1 Min</li>
+                                    <li><i class="fa fa-check"/>Operating Temperature: -10 to + 40 Deg C</li>
+                                    <li><i class="fa fa-check"/>Accourancy: +-1 Min per month</li>
+                                    <li><i class="fa fa-check"/>24 hours / 7 days a week programmable</li>
+                                </ul>
+                            </div>
+                            <div class="col-md-6">
+                                <ul class="list-unstyled feature-list">
+                                    <li><i class="fa fa-check"/>Built in battery for backup when power failure</li>
+                                    <li><i class="fa fa-check"/>Repeat programs with 16 on/off settings, and setting on/off manually</li>
+                                    <li><i class="fa fa-check"/>Battery Backup: Ni-Mh 1.2V 80mAh</li>
+                                    <li><i class="fa fa-check"/>Current Consumption: 0.015MA</li>
+                                    <li><i class="fa fa-check"/>Socket Type: Indian Standard</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="tab-pane fade" id="info-pane" role="tabpanel" aria-labelledby="info-tab">
+                        <ul class="list-unstyled specs-list">
+                            <li><span>Stand Up</span><span>35”L x 24”W x 37-45”H(front to back wheel)</span></li>
+                            <li><span>Folded (W/O Wheels)</span><span>32.5”L x 18.5”W x 16.5”H</span></li>
+                            <li><span>Door Pass Through</span><span>24</span></li>
+                            <li><span>Frame</span><span>Aluminum</span></li>
+                            <li><span>Weight (W/O Wheels)</span><span>20 LBS</span></li>
+                            <li><span>Weight Capacity</span><span>60 LBS</span></li>
+                        </ul>
+                    </div>
+
+                    <div class="tab-pane fade" id="reviews-pane" role="tabpanel" aria-labelledby="reviews-tab">
+                        <div class="existing-reviews">
+                            <div class="review-item">
+                                <img src="/custom_website_builder/static/src/img/avatar1.jpg" class="review-avatar" alt="Linda Heyes"/>
+                                <div class="review-content">
+                                    <h6 class="review-author">Linda Heyes</h6>
+                                    <p class="review-date">May 14, 2025</p>
+                                    <p class="review-text">Vestibulum eu quam nec neque pellentesque efficitur id eget niel. Proin porta est convallis lacus blandit pretium sed non enim.</p>
+                                </div>
+                            </div>
+                             <div class="review-item">
+                                <img src="/custom_website_builder/static/src/img/avatar2.jpg" class="review-avatar" alt="Patrick M. Newman"/>
+                                <div class="review-content">
+                                    <h6 class="review-author">Patrick M. Newman</h6>
+                                    <p class="review-date">May 14, 2025</p>
+                                    <p class="review-text">Real authentic genuine quality however it fit me like an XL size when in fact Im L. Beware</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="review-form-wrapper mt-5">
+                            <h3 class="mb-3">Add A Review</h3>
+                            <p class="text-secondary small">Your email address will not be published. Required fields are marked *</p>
+                            <form>
+                                <div class="mb-3">
+                                    <label class="form-label">Your Rating *</label>
+                                    <div class="rating-stars-input">
+                                        <i class="fa fa-star-o"/> <i class="fa fa-star-o"/> <i class="fa fa-star-o"/> <i class="fa fa-star-o"/> <i class="fa fa-star-o"/>
+                                    </div>
+                                </div>
+                                <div class="row">
+                                    <div class="col-md-6 mb-3"><input type="text" class="form-control" placeholder="Name *"/></div>
+                                    <div class="col-md-6 mb-3"><input type="email" class="form-control" placeholder="Email *"/></div>
+                                </div>
+                                <div class="mb-3"><textarea class="form-control" rows="5" placeholder="Your review *"></textarea></div>
+                                <div class="form-check mb-4">
+                                    <input class="form-check-input" type="checkbox" value="" id="saveReviewInfo"/>
+                                    <label class="form-check-label" for="saveReviewInfo">Save my name, email, and website in this browser for the next time I comment.</label>
+                                </div>
+                                <button type="submit" class="btn btn-dark rounded-pill">Submit <i class="fa fa-chevron-right ms-2 small"/></button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </template>
+
+    <template id="product_tabs_snippet_add" inherit_id="website.snippets">
+        <xpath expr="//snippets[@id='snippet_content']" position="inside">
+            <t t-snippet="custom_website_builder.product_tabs_snippet" t-thumbnail="/custom_website_builder/static/src/img/snippets_thumb/product_tabs.svg"/>
+        </xpath>
+    </template>
+</odoo>
